@@ -1,15 +1,17 @@
 .venv/
+venv/
 __pycache__/
 *.py[cod]
+*.egg-info/
 .ipynb_checkpoints/
 .DS_Store
+
 .env
 .env.*
 
-# Model checkpoints
 *.pt
 *.pth
 *.ckpt
 
-# Generated datasets
-data/
+/data/
+*.npz

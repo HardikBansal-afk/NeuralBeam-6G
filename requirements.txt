@@ -1,0 +1,11 @@
+torch>=2.9
+sionna-no-rt>=2.2
+numpy
+scipy
+pandas
+matplotlib
+plotly
+scikit-learn
+jupyterlab
+tqdm
+pytest
