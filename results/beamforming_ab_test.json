@@ -1,0 +1,22 @@
+{
+    "direct": {
+        "convention": "direct",
+        "unique_beams": 7,
+        "common_beam": 29,
+        "mean_beam_dispersion": 0.03825,
+        "maximum_beam_dispersion": 0.5,
+        "oracle_average_power": 158.89849853515625,
+        "common_average_power": 94.0220718383789,
+        "power_loss_db": 2.2788997656511616
+    },
+    "conjugated": {
+        "convention": "conjugated",
+        "unique_beams": 7,
+        "common_beam": 34,
+        "mean_beam_dispersion": 0.03825,
+        "maximum_beam_dispersion": 0.5,
+        "oracle_average_power": 158.89849853515625,
+        "common_average_power": 94.0220718383789,
+        "power_loss_db": 2.2788997656511616
+    }
+}

@@ -1,0 +1,58 @@
+[
+    {
+        "bandwidth_mhz": 3.0,
+        "subcarrier_spacing_khz": 15.0,
+        "common_beam": 30,
+        "unique_beams": 3,
+        "mean_frequency_selectivity": 0.07982617616653442,
+        "mean_beam_disagreement": 0.03172500014305115,
+        "maximum_beam_disagreement": 0.5,
+        "power_loss_percent": 17.291892803234436,
+        "power_loss_db": 0.8245191803813825,
+        "optimal_average_power": 230.3321075439453,
+        "common_average_power": 190.50332641601562,
+        "validation_error": 9.5367431640625e-07
+    },
+    {
+        "bandwidth_mhz": 6.0,
+        "subcarrier_spacing_khz": 30.0,
+        "common_beam": 30,
+        "unique_beams": 3,
+        "mean_frequency_selectivity": 0.15234166383743286,
+        "mean_beam_disagreement": 0.07794999986886979,
+        "maximum_beam_disagreement": 0.5,
+        "power_loss_percent": 17.65079214137062,
+        "power_loss_db": 0.8434057408112146,
+        "optimal_average_power": 230.42149353027344,
+        "common_average_power": 189.75027465820312,
+        "validation_error": 1.3486991292666062e-06
+    },
+    {
+        "bandwidth_mhz": 12.0,
+        "subcarrier_spacing_khz": 60.0,
+        "common_beam": 30,
+        "unique_beams": 4,
+        "mean_frequency_selectivity": 0.27307283878326416,
+        "mean_beam_disagreement": 0.18864999949932099,
+        "maximum_beam_disagreement": 0.5,
+        "power_loss_percent": 19.383405146402463,
+        "power_loss_db": 0.9357554986349775,
+        "optimal_average_power": 231.7405242919922,
+        "common_average_power": 186.82131958007812,
+        "validation_error": 1.0662403155947686e-06
+    },
+    {
+        "bandwidth_mhz": 24.0,
+        "subcarrier_spacing_khz": 120.0,
+        "common_beam": 30,
+        "unique_beams": 5,
+        "mean_frequency_selectivity": 0.42643481492996216,
+        "mean_beam_disagreement": 0.3387750005722046,
+        "maximum_beam_disagreement": 0.5,
+        "power_loss_percent": 24.661708623325058,
+        "power_loss_db": 1.2298423353673595,
+        "optimal_average_power": 234.22251892089844,
+        "common_average_power": 176.45924377441406,
+        "validation_error": 2.1883915906073526e-06
+    }
+]

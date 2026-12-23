@@ -1,0 +1,864 @@
+{
+    "experiment": "004C.7",
+    "title": "Physical Angle-to-Beam Validation",
+    "num_antennas": 64,
+    "num_beams": 64,
+    "array_axis": 1,
+    "carrier_frequency_hz": 3500000000.0,
+    "wavelength_m": 0.085654988,
+    "spacing_wavelengths": 0.5,
+    "results": {
+        "negative_phase": {
+            "direct": {
+                "convention": "direct",
+                "phase_sign": -1,
+                "mean_angular_error_deg": 72.83269690868762,
+                "maximum_angular_error_deg": 141.8051276612332,
+                "unique_beams": 29,
+                "records": [
+                    {
+                        "incident_angle_deg": -70.0,
+                        "selected_beam": 63,
+                        "selected_angle_deg": 71.80512766123321,
+                        "angular_error_deg": 141.8051276612332,
+                        "maximum_beam_power": 0.6896411425372169
+                    },
+                    {
+                        "incident_angle_deg": -65.0,
+                        "selected_beam": 62,
+                        "selected_angle_deg": 66.90288769226,
+                        "angular_error_deg": 131.90288769225998,
+                        "maximum_beam_power": 0.5167769829252535
+                    },
+                    {
+                        "incident_angle_deg": -60.0,
+                        "selected_beam": 60,
+                        "selected_angle_deg": 59.26315822557072,
+                        "angular_error_deg": 119.26315822557072,
+                        "maximum_beam_power": 0.8654959401196752
+                    },
+                    {
+                        "incident_angle_deg": -55.0,
+                        "selected_beam": 59,
+                        "selected_angle_deg": 56.03357144334919,
+                        "angular_error_deg": 111.03357144334919,
+                        "maximum_beam_power": 0.6945101908669211
+                    },
+                    {
+                        "incident_angle_deg": -50.0,
+                        "selected_beam": 57,
+                        "selected_angle_deg": 50.26844274022758,
+                        "angular_error_deg": 100.26844274022758,
+                        "maximum_beam_power": 0.9699904145918457
+                    },
+                    {
+                        "incident_angle_deg": -45.0,
+                        "selected_beam": 55,
+                        "selected_angle_deg": 45.131691254583856,
+                        "angular_error_deg": 90.13169125458386,
+                        "maximum_beam_power": 0.9911555680231785
+                    },
+                    {
+                        "incident_angle_deg": -40.0,
+                        "selected_beam": 53,
+                        "selected_angle_deg": 40.42203277005694,
+                        "angular_error_deg": 80.42203277005694,
+                        "maximum_beam_power": 0.8978709291925855
+                    },
+                    {
+                        "incident_angle_deg": -35.0,
+                        "selected_beam": 51,
+                        "selected_angle_deg": 36.02195670997232,
+                        "angular_error_deg": 71.02195670997233,
+                        "maximum_beam_power": 0.46369457017191024
+                    },
+                    {
+                        "incident_angle_deg": -30.0,
+                        "selected_beam": 48,
+                        "selected_angle_deg": 29.842602080557494,
+                        "angular_error_deg": 59.8426020805575,
+                        "maximum_beam_power": 0.9810522200346038
+                    },
+                    {
+                        "incident_angle_deg": -25.0,
+                        "selected_beam": 46,
+                        "selected_angle_deg": 25.931838127098494,
+                        "angular_error_deg": 50.931838127098494,
+                        "maximum_beam_power": 0.4549152769087463
+                    },
+                    {
+                        "incident_angle_deg": -20.0,
+                        "selected_beam": 43,
+                        "selected_angle_deg": 20.293264666892288,
+                        "angular_error_deg": 40.293264666892284,
+                        "maximum_beam_power": 0.9246102818557824
+                    },
+                    {
+                        "incident_angle_deg": -15.0,
+                        "selected_beam": 40,
+                        "selected_angle_deg": 14.853546677567994,
+                        "angular_error_deg": 29.853546677567994,
+                        "maximum_beam_power": 0.9796229167372902
+                    },
+                    {
+                        "incident_angle_deg": -10.0,
+                        "selected_beam": 37,
+                        "selected_angle_deg": 9.547953480789385,
+                        "angular_error_deg": 19.547953480789385,
+                        "maximum_beam_power": 0.8122699446259647
+                    },
+                    {
+                        "incident_angle_deg": -5.0,
+                        "selected_beam": 34,
+                        "selected_angle_deg": 4.324023284164906,
+                        "angular_error_deg": 9.324023284164905,
+                        "maximum_beam_power": 0.612900876611336
+                    },
+                    {
+                        "incident_angle_deg": 0.0,
+                        "selected_beam": 32,
+                        "selected_angle_deg": 0.8640167232923711,
+                        "angular_error_deg": 0.8640167232923711,
+                        "maximum_beam_power": 0.43391835902173853
+                    },
+                    {
+                        "incident_angle_deg": 5.0,
+                        "selected_beam": 29,
+                        "selected_angle_deg": -4.324023284164912,
+                        "angular_error_deg": 9.324023284164912,
+                        "maximum_beam_power": 0.612900876611342
+                    },
+                    {
+                        "incident_angle_deg": 10.0,
+                        "selected_beam": 26,
+                        "selected_angle_deg": -9.547953480789399,
+                        "angular_error_deg": 19.5479534807894,
+                        "maximum_beam_power": 0.8122699446259739
+                    },
+                    {
+                        "incident_angle_deg": 15.0,
+                        "selected_beam": 23,
+                        "selected_angle_deg": -14.853546677567994,
+                        "angular_error_deg": 29.853546677567994,
+                        "maximum_beam_power": 0.9796229167372902
+                    },
+                    {
+                        "incident_angle_deg": 20.0,
+                        "selected_beam": 20,
+                        "selected_angle_deg": -20.293264666892295,
+                        "angular_error_deg": 40.2932646668923,
+                        "maximum_beam_power": 0.9246102818557783
+                    },
+                    {
+                        "incident_angle_deg": 25.0,
+                        "selected_beam": 17,
+                        "selected_angle_deg": -25.931838127098494,
+                        "angular_error_deg": 50.931838127098494,
+                        "maximum_beam_power": 0.4549152769087463
+                    },
+                    {
+                        "incident_angle_deg": 30.0,
+                        "selected_beam": 15,
+                        "selected_angle_deg": -29.842602080557512,
+                        "angular_error_deg": 59.84260208055751,
+                        "maximum_beam_power": 0.9810522200346072
+                    },
+                    {
+                        "incident_angle_deg": 35.0,
+                        "selected_beam": 12,
+                        "selected_angle_deg": -36.02195670997233,
+                        "angular_error_deg": 71.02195670997233,
+                        "maximum_beam_power": 0.46369457017190174
+                    },
+                    {
+                        "incident_angle_deg": 40.0,
+                        "selected_beam": 10,
+                        "selected_angle_deg": -40.42203277005694,
+                        "angular_error_deg": 80.42203277005694,
+                        "maximum_beam_power": 0.8978709291925855
+                    },
+                    {
+                        "incident_angle_deg": 45.0,
+                        "selected_beam": 8,
+                        "selected_angle_deg": -45.131691254583856,
+                        "angular_error_deg": 90.13169125458386,
+                        "maximum_beam_power": 0.9911555680231785
+                    },
+                    {
+                        "incident_angle_deg": 50.0,
+                        "selected_beam": 6,
+                        "selected_angle_deg": -50.26844274022758,
+                        "angular_error_deg": 100.26844274022758,
+                        "maximum_beam_power": 0.9699904145918457
+                    },
+                    {
+                        "incident_angle_deg": 55.0,
+                        "selected_beam": 4,
+                        "selected_angle_deg": -56.03357144334919,
+                        "angular_error_deg": 111.03357144334919,
+                        "maximum_beam_power": 0.6945101908669211
+                    },
+                    {
+                        "incident_angle_deg": 60.0,
+                        "selected_beam": 3,
+                        "selected_angle_deg": -59.263158225570734,
+                        "angular_error_deg": 119.26315822557073,
+                        "maximum_beam_power": 0.8654959401196807
+                    },
+                    {
+                        "incident_angle_deg": 65.0,
+                        "selected_beam": 1,
+                        "selected_angle_deg": -66.90288769226002,
+                        "angular_error_deg": 131.90288769226004,
+                        "maximum_beam_power": 0.5167769829252453
+                    },
+                    {
+                        "incident_angle_deg": 70.0,
+                        "selected_beam": 0,
+                        "selected_angle_deg": -71.80512766123321,
+                        "angular_error_deg": 141.8051276612332,
+                        "maximum_beam_power": 0.6896411425372169
+                    }
+                ]
+            },
+            "conjugated": {
+                "convention": "conjugated",
+                "phase_sign": -1,
+                "mean_angular_error_deg": 0.7180370812875554,
+                "maximum_angular_error_deg": 1.9028876922600233,
+                "unique_beams": 29,
+                "records": [
+                    {
+                        "incident_angle_deg": -70.0,
+                        "selected_beam": 0,
+                        "selected_angle_deg": -71.80512766123321,
+                        "angular_error_deg": 1.8051276612332146,
+                        "maximum_beam_power": 0.6896411425372169
+                    },
+                    {
+                        "incident_angle_deg": -65.0,
+                        "selected_beam": 1,
+                        "selected_angle_deg": -66.90288769226002,
+                        "angular_error_deg": 1.9028876922600233,
+                        "maximum_beam_power": 0.5167769829252453
+                    },
+                    {
+                        "incident_angle_deg": -60.0,
+                        "selected_beam": 3,
+                        "selected_angle_deg": -59.263158225570734,
+                        "angular_error_deg": 0.7368417744292657,
+                        "maximum_beam_power": 0.8654959401196807
+                    },
+                    {
+                        "incident_angle_deg": -55.0,
+                        "selected_beam": 4,
+                        "selected_angle_deg": -56.03357144334919,
+                        "angular_error_deg": 1.0335714433491887,
+                        "maximum_beam_power": 0.6945101908669211
+                    },
+                    {
+                        "incident_angle_deg": -50.0,
+                        "selected_beam": 6,
+                        "selected_angle_deg": -50.26844274022758,
+                        "angular_error_deg": 0.2684427402275773,
+                        "maximum_beam_power": 0.9699904145918457
+                    },
+                    {
+                        "incident_angle_deg": -45.0,
+                        "selected_beam": 8,
+                        "selected_angle_deg": -45.131691254583856,
+                        "angular_error_deg": 0.13169125458385622,
+                        "maximum_beam_power": 0.9911555680231785
+                    },
+                    {
+                        "incident_angle_deg": -40.0,
+                        "selected_beam": 10,
+                        "selected_angle_deg": -40.42203277005694,
+                        "angular_error_deg": 0.42203277005693707,
+                        "maximum_beam_power": 0.8978709291925855
+                    },
+                    {
+                        "incident_angle_deg": -35.0,
+                        "selected_beam": 12,
+                        "selected_angle_deg": -36.02195670997233,
+                        "angular_error_deg": 1.0219567099723292,
+                        "maximum_beam_power": 0.46369457017190174
+                    },
+                    {
+                        "incident_angle_deg": -30.0,
+                        "selected_beam": 15,
+                        "selected_angle_deg": -29.842602080557512,
+                        "angular_error_deg": 0.15739791944248793,
+                        "maximum_beam_power": 0.9810522200346072
+                    },
+                    {
+                        "incident_angle_deg": -25.0,
+                        "selected_beam": 17,
+                        "selected_angle_deg": -25.931838127098494,
+                        "angular_error_deg": 0.9318381270984943,
+                        "maximum_beam_power": 0.4549152769087463
+                    },
+                    {
+                        "incident_angle_deg": -20.0,
+                        "selected_beam": 20,
+                        "selected_angle_deg": -20.293264666892295,
+                        "angular_error_deg": 0.2932646668922949,
+                        "maximum_beam_power": 0.9246102818557783
+                    },
+                    {
+                        "incident_angle_deg": -15.0,
+                        "selected_beam": 23,
+                        "selected_angle_deg": -14.853546677567994,
+                        "angular_error_deg": 0.1464533224320057,
+                        "maximum_beam_power": 0.9796229167372902
+                    },
+                    {
+                        "incident_angle_deg": -10.0,
+                        "selected_beam": 26,
+                        "selected_angle_deg": -9.547953480789399,
+                        "angular_error_deg": 0.4520465192106009,
+                        "maximum_beam_power": 0.8122699446259739
+                    },
+                    {
+                        "incident_angle_deg": -5.0,
+                        "selected_beam": 29,
+                        "selected_angle_deg": -4.324023284164912,
+                        "angular_error_deg": 0.6759767158350876,
+                        "maximum_beam_power": 0.612900876611342
+                    },
+                    {
+                        "incident_angle_deg": 0.0,
+                        "selected_beam": 32,
+                        "selected_angle_deg": 0.8640167232923711,
+                        "angular_error_deg": 0.8640167232923711,
+                        "maximum_beam_power": 0.43391835902173853
+                    },
+                    {
+                        "incident_angle_deg": 5.0,
+                        "selected_beam": 34,
+                        "selected_angle_deg": 4.324023284164906,
+                        "angular_error_deg": 0.6759767158350938,
+                        "maximum_beam_power": 0.612900876611336
+                    },
+                    {
+                        "incident_angle_deg": 10.0,
+                        "selected_beam": 37,
+                        "selected_angle_deg": 9.547953480789385,
+                        "angular_error_deg": 0.4520465192106151,
+                        "maximum_beam_power": 0.8122699446259647
+                    },
+                    {
+                        "incident_angle_deg": 15.0,
+                        "selected_beam": 40,
+                        "selected_angle_deg": 14.853546677567994,
+                        "angular_error_deg": 0.1464533224320057,
+                        "maximum_beam_power": 0.9796229167372902
+                    },
+                    {
+                        "incident_angle_deg": 20.0,
+                        "selected_beam": 43,
+                        "selected_angle_deg": 20.293264666892288,
+                        "angular_error_deg": 0.2932646668922878,
+                        "maximum_beam_power": 0.9246102818557824
+                    },
+                    {
+                        "incident_angle_deg": 25.0,
+                        "selected_beam": 46,
+                        "selected_angle_deg": 25.931838127098494,
+                        "angular_error_deg": 0.9318381270984943,
+                        "maximum_beam_power": 0.4549152769087463
+                    },
+                    {
+                        "incident_angle_deg": 30.0,
+                        "selected_beam": 48,
+                        "selected_angle_deg": 29.842602080557494,
+                        "angular_error_deg": 0.1573979194425057,
+                        "maximum_beam_power": 0.9810522200346038
+                    },
+                    {
+                        "incident_angle_deg": 35.0,
+                        "selected_beam": 51,
+                        "selected_angle_deg": 36.02195670997232,
+                        "angular_error_deg": 1.0219567099723221,
+                        "maximum_beam_power": 0.46369457017191024
+                    },
+                    {
+                        "incident_angle_deg": 40.0,
+                        "selected_beam": 53,
+                        "selected_angle_deg": 40.42203277005694,
+                        "angular_error_deg": 0.42203277005693707,
+                        "maximum_beam_power": 0.8978709291925855
+                    },
+                    {
+                        "incident_angle_deg": 45.0,
+                        "selected_beam": 55,
+                        "selected_angle_deg": 45.131691254583856,
+                        "angular_error_deg": 0.13169125458385622,
+                        "maximum_beam_power": 0.9911555680231785
+                    },
+                    {
+                        "incident_angle_deg": 50.0,
+                        "selected_beam": 57,
+                        "selected_angle_deg": 50.26844274022758,
+                        "angular_error_deg": 0.2684427402275773,
+                        "maximum_beam_power": 0.9699904145918457
+                    },
+                    {
+                        "incident_angle_deg": 55.0,
+                        "selected_beam": 59,
+                        "selected_angle_deg": 56.03357144334919,
+                        "angular_error_deg": 1.0335714433491887,
+                        "maximum_beam_power": 0.6945101908669211
+                    },
+                    {
+                        "incident_angle_deg": 60.0,
+                        "selected_beam": 60,
+                        "selected_angle_deg": 59.26315822557072,
+                        "angular_error_deg": 0.7368417744292799,
+                        "maximum_beam_power": 0.8654959401196752
+                    },
+                    {
+                        "incident_angle_deg": 65.0,
+                        "selected_beam": 62,
+                        "selected_angle_deg": 66.90288769226,
+                        "angular_error_deg": 1.9028876922599949,
+                        "maximum_beam_power": 0.5167769829252535
+                    },
+                    {
+                        "incident_angle_deg": 70.0,
+                        "selected_beam": 63,
+                        "selected_angle_deg": 71.80512766123321,
+                        "angular_error_deg": 1.8051276612332146,
+                        "maximum_beam_power": 0.6896411425372169
+                    }
+                ]
+            }
+        },
+        "positive_phase": {
+            "direct": {
+                "convention": "direct",
+                "phase_sign": 1,
+                "mean_angular_error_deg": 0.7180370812875554,
+                "maximum_angular_error_deg": 1.9028876922600233,
+                "unique_beams": 29,
+                "records": [
+                    {
+                        "incident_angle_deg": -70.0,
+                        "selected_beam": 0,
+                        "selected_angle_deg": -71.80512766123321,
+                        "angular_error_deg": 1.8051276612332146,
+                        "maximum_beam_power": 0.6896411425372169
+                    },
+                    {
+                        "incident_angle_deg": -65.0,
+                        "selected_beam": 1,
+                        "selected_angle_deg": -66.90288769226002,
+                        "angular_error_deg": 1.9028876922600233,
+                        "maximum_beam_power": 0.5167769829252453
+                    },
+                    {
+                        "incident_angle_deg": -60.0,
+                        "selected_beam": 3,
+                        "selected_angle_deg": -59.263158225570734,
+                        "angular_error_deg": 0.7368417744292657,
+                        "maximum_beam_power": 0.8654959401196807
+                    },
+                    {
+                        "incident_angle_deg": -55.0,
+                        "selected_beam": 4,
+                        "selected_angle_deg": -56.03357144334919,
+                        "angular_error_deg": 1.0335714433491887,
+                        "maximum_beam_power": 0.6945101908669211
+                    },
+                    {
+                        "incident_angle_deg": -50.0,
+                        "selected_beam": 6,
+                        "selected_angle_deg": -50.26844274022758,
+                        "angular_error_deg": 0.2684427402275773,
+                        "maximum_beam_power": 0.9699904145918457
+                    },
+                    {
+                        "incident_angle_deg": -45.0,
+                        "selected_beam": 8,
+                        "selected_angle_deg": -45.131691254583856,
+                        "angular_error_deg": 0.13169125458385622,
+                        "maximum_beam_power": 0.9911555680231785
+                    },
+                    {
+                        "incident_angle_deg": -40.0,
+                        "selected_beam": 10,
+                        "selected_angle_deg": -40.42203277005694,
+                        "angular_error_deg": 0.42203277005693707,
+                        "maximum_beam_power": 0.8978709291925855
+                    },
+                    {
+                        "incident_angle_deg": -35.0,
+                        "selected_beam": 12,
+                        "selected_angle_deg": -36.02195670997233,
+                        "angular_error_deg": 1.0219567099723292,
+                        "maximum_beam_power": 0.46369457017190174
+                    },
+                    {
+                        "incident_angle_deg": -30.0,
+                        "selected_beam": 15,
+                        "selected_angle_deg": -29.842602080557512,
+                        "angular_error_deg": 0.15739791944248793,
+                        "maximum_beam_power": 0.9810522200346072
+                    },
+                    {
+                        "incident_angle_deg": -25.0,
+                        "selected_beam": 17,
+                        "selected_angle_deg": -25.931838127098494,
+                        "angular_error_deg": 0.9318381270984943,
+                        "maximum_beam_power": 0.4549152769087463
+                    },
+                    {
+                        "incident_angle_deg": -20.0,
+                        "selected_beam": 20,
+                        "selected_angle_deg": -20.293264666892295,
+                        "angular_error_deg": 0.2932646668922949,
+                        "maximum_beam_power": 0.9246102818557783
+                    },
+                    {
+                        "incident_angle_deg": -15.0,
+                        "selected_beam": 23,
+                        "selected_angle_deg": -14.853546677567994,
+                        "angular_error_deg": 0.1464533224320057,
+                        "maximum_beam_power": 0.9796229167372902
+                    },
+                    {
+                        "incident_angle_deg": -10.0,
+                        "selected_beam": 26,
+                        "selected_angle_deg": -9.547953480789399,
+                        "angular_error_deg": 0.4520465192106009,
+                        "maximum_beam_power": 0.8122699446259739
+                    },
+                    {
+                        "incident_angle_deg": -5.0,
+                        "selected_beam": 29,
+                        "selected_angle_deg": -4.324023284164912,
+                        "angular_error_deg": 0.6759767158350876,
+                        "maximum_beam_power": 0.612900876611342
+                    },
+                    {
+                        "incident_angle_deg": 0.0,
+                        "selected_beam": 32,
+                        "selected_angle_deg": 0.8640167232923711,
+                        "angular_error_deg": 0.8640167232923711,
+                        "maximum_beam_power": 0.43391835902173853
+                    },
+                    {
+                        "incident_angle_deg": 5.0,
+                        "selected_beam": 34,
+                        "selected_angle_deg": 4.324023284164906,
+                        "angular_error_deg": 0.6759767158350938,
+                        "maximum_beam_power": 0.612900876611336
+                    },
+                    {
+                        "incident_angle_deg": 10.0,
+                        "selected_beam": 37,
+                        "selected_angle_deg": 9.547953480789385,
+                        "angular_error_deg": 0.4520465192106151,
+                        "maximum_beam_power": 0.8122699446259647
+                    },
+                    {
+                        "incident_angle_deg": 15.0,
+                        "selected_beam": 40,
+                        "selected_angle_deg": 14.853546677567994,
+                        "angular_error_deg": 0.1464533224320057,
+                        "maximum_beam_power": 0.9796229167372902
+                    },
+                    {
+                        "incident_angle_deg": 20.0,
+                        "selected_beam": 43,
+                        "selected_angle_deg": 20.293264666892288,
+                        "angular_error_deg": 0.2932646668922878,
+                        "maximum_beam_power": 0.9246102818557824
+                    },
+                    {
+                        "incident_angle_deg": 25.0,
+                        "selected_beam": 46,
+                        "selected_angle_deg": 25.931838127098494,
+                        "angular_error_deg": 0.9318381270984943,
+                        "maximum_beam_power": 0.4549152769087463
+                    },
+                    {
+                        "incident_angle_deg": 30.0,
+                        "selected_beam": 48,
+                        "selected_angle_deg": 29.842602080557494,
+                        "angular_error_deg": 0.1573979194425057,
+                        "maximum_beam_power": 0.9810522200346038
+                    },
+                    {
+                        "incident_angle_deg": 35.0,
+                        "selected_beam": 51,
+                        "selected_angle_deg": 36.02195670997232,
+                        "angular_error_deg": 1.0219567099723221,
+                        "maximum_beam_power": 0.46369457017191024
+                    },
+                    {
+                        "incident_angle_deg": 40.0,
+                        "selected_beam": 53,
+                        "selected_angle_deg": 40.42203277005694,
+                        "angular_error_deg": 0.42203277005693707,
+                        "maximum_beam_power": 0.8978709291925855
+                    },
+                    {
+                        "incident_angle_deg": 45.0,
+                        "selected_beam": 55,
+                        "selected_angle_deg": 45.131691254583856,
+                        "angular_error_deg": 0.13169125458385622,
+                        "maximum_beam_power": 0.9911555680231785
+                    },
+                    {
+                        "incident_angle_deg": 50.0,
+                        "selected_beam": 57,
+                        "selected_angle_deg": 50.26844274022758,
+                        "angular_error_deg": 0.2684427402275773,
+                        "maximum_beam_power": 0.9699904145918457
+                    },
+                    {
+                        "incident_angle_deg": 55.0,
+                        "selected_beam": 59,
+                        "selected_angle_deg": 56.03357144334919,
+                        "angular_error_deg": 1.0335714433491887,
+                        "maximum_beam_power": 0.6945101908669211
+                    },
+                    {
+                        "incident_angle_deg": 60.0,
+                        "selected_beam": 60,
+                        "selected_angle_deg": 59.26315822557072,
+                        "angular_error_deg": 0.7368417744292799,
+                        "maximum_beam_power": 0.8654959401196752
+                    },
+                    {
+                        "incident_angle_deg": 65.0,
+                        "selected_beam": 62,
+                        "selected_angle_deg": 66.90288769226,
+                        "angular_error_deg": 1.9028876922599949,
+                        "maximum_beam_power": 0.5167769829252535
+                    },
+                    {
+                        "incident_angle_deg": 70.0,
+                        "selected_beam": 63,
+                        "selected_angle_deg": 71.80512766123321,
+                        "angular_error_deg": 1.8051276612332146,
+                        "maximum_beam_power": 0.6896411425372169
+                    }
+                ]
+            },
+            "conjugated": {
+                "convention": "conjugated",
+                "phase_sign": 1,
+                "mean_angular_error_deg": 72.83269690868762,
+                "maximum_angular_error_deg": 141.8051276612332,
+                "unique_beams": 29,
+                "records": [
+                    {
+                        "incident_angle_deg": -70.0,
+                        "selected_beam": 63,
+                        "selected_angle_deg": 71.80512766123321,
+                        "angular_error_deg": 141.8051276612332,
+                        "maximum_beam_power": 0.6896411425372169
+                    },
+                    {
+                        "incident_angle_deg": -65.0,
+                        "selected_beam": 62,
+                        "selected_angle_deg": 66.90288769226,
+                        "angular_error_deg": 131.90288769225998,
+                        "maximum_beam_power": 0.5167769829252535
+                    },
+                    {
+                        "incident_angle_deg": -60.0,
+                        "selected_beam": 60,
+                        "selected_angle_deg": 59.26315822557072,
+                        "angular_error_deg": 119.26315822557072,
+                        "maximum_beam_power": 0.8654959401196752
+                    },
+                    {
+                        "incident_angle_deg": -55.0,
+                        "selected_beam": 59,
+                        "selected_angle_deg": 56.03357144334919,
+                        "angular_error_deg": 111.03357144334919,
+                        "maximum_beam_power": 0.6945101908669211
+                    },
+                    {
+                        "incident_angle_deg": -50.0,
+                        "selected_beam": 57,
+                        "selected_angle_deg": 50.26844274022758,
+                        "angular_error_deg": 100.26844274022758,
+                        "maximum_beam_power": 0.9699904145918457
+                    },
+                    {
+                        "incident_angle_deg": -45.0,
+                        "selected_beam": 55,
+                        "selected_angle_deg": 45.131691254583856,
+                        "angular_error_deg": 90.13169125458386,
+                        "maximum_beam_power": 0.9911555680231785
+                    },
+                    {
+                        "incident_angle_deg": -40.0,
+                        "selected_beam": 53,
+                        "selected_angle_deg": 40.42203277005694,
+                        "angular_error_deg": 80.42203277005694,
+                        "maximum_beam_power": 0.8978709291925855
+                    },
+                    {
+                        "incident_angle_deg": -35.0,
+                        "selected_beam": 51,
+                        "selected_angle_deg": 36.02195670997232,
+                        "angular_error_deg": 71.02195670997233,
+                        "maximum_beam_power": 0.46369457017191024
+                    },
+                    {
+                        "incident_angle_deg": -30.0,
+                        "selected_beam": 48,
+                        "selected_angle_deg": 29.842602080557494,
+                        "angular_error_deg": 59.8426020805575,
+                        "maximum_beam_power": 0.9810522200346038
+                    },
+                    {
+                        "incident_angle_deg": -25.0,
+                        "selected_beam": 46,
+                        "selected_angle_deg": 25.931838127098494,
+                        "angular_error_deg": 50.931838127098494,
+                        "maximum_beam_power": 0.4549152769087463
+                    },
+                    {
+                        "incident_angle_deg": -20.0,
+                        "selected_beam": 43,
+                        "selected_angle_deg": 20.293264666892288,
+                        "angular_error_deg": 40.293264666892284,
+                        "maximum_beam_power": 0.9246102818557824
+                    },
+                    {
+                        "incident_angle_deg": -15.0,
+                        "selected_beam": 40,
+                        "selected_angle_deg": 14.853546677567994,
+                        "angular_error_deg": 29.853546677567994,
+                        "maximum_beam_power": 0.9796229167372902
+                    },
+                    {
+                        "incident_angle_deg": -10.0,
+                        "selected_beam": 37,
+                        "selected_angle_deg": 9.547953480789385,
+                        "angular_error_deg": 19.547953480789385,
+                        "maximum_beam_power": 0.8122699446259647
+                    },
+                    {
+                        "incident_angle_deg": -5.0,
+                        "selected_beam": 34,
+                        "selected_angle_deg": 4.324023284164906,
+                        "angular_error_deg": 9.324023284164905,
+                        "maximum_beam_power": 0.612900876611336
+                    },
+                    {
+                        "incident_angle_deg": 0.0,
+                        "selected_beam": 32,
+                        "selected_angle_deg": 0.8640167232923711,
+                        "angular_error_deg": 0.8640167232923711,
+                        "maximum_beam_power": 0.43391835902173853
+                    },
+                    {
+                        "incident_angle_deg": 5.0,
+                        "selected_beam": 29,
+                        "selected_angle_deg": -4.324023284164912,
+                        "angular_error_deg": 9.324023284164912,
+                        "maximum_beam_power": 0.612900876611342
+                    },
+                    {
+                        "incident_angle_deg": 10.0,
+                        "selected_beam": 26,
+                        "selected_angle_deg": -9.547953480789399,
+                        "angular_error_deg": 19.5479534807894,
+                        "maximum_beam_power": 0.8122699446259739
+                    },
+                    {
+                        "incident_angle_deg": 15.0,
+                        "selected_beam": 23,
+                        "selected_angle_deg": -14.853546677567994,
+                        "angular_error_deg": 29.853546677567994,
+                        "maximum_beam_power": 0.9796229167372902
+                    },
+                    {
+                        "incident_angle_deg": 20.0,
+                        "selected_beam": 20,
+                        "selected_angle_deg": -20.293264666892295,
+                        "angular_error_deg": 40.2932646668923,
+                        "maximum_beam_power": 0.9246102818557783
+                    },
+                    {
+                        "incident_angle_deg": 25.0,
+                        "selected_beam": 17,
+                        "selected_angle_deg": -25.931838127098494,
+                        "angular_error_deg": 50.931838127098494,
+                        "maximum_beam_power": 0.4549152769087463
+                    },
+                    {
+                        "incident_angle_deg": 30.0,
+                        "selected_beam": 15,
+                        "selected_angle_deg": -29.842602080557512,
+                        "angular_error_deg": 59.84260208055751,
+                        "maximum_beam_power": 0.9810522200346072
+                    },
+                    {
+                        "incident_angle_deg": 35.0,
+                        "selected_beam": 12,
+                        "selected_angle_deg": -36.02195670997233,
+                        "angular_error_deg": 71.02195670997233,
+                        "maximum_beam_power": 0.46369457017190174
+                    },
+                    {
+                        "incident_angle_deg": 40.0,
+                        "selected_beam": 10,
+                        "selected_angle_deg": -40.42203277005694,
+                        "angular_error_deg": 80.42203277005694,
+                        "maximum_beam_power": 0.8978709291925855
+                    },
+                    {
+                        "incident_angle_deg": 45.0,
+                        "selected_beam": 8,
+                        "selected_angle_deg": -45.131691254583856,
+                        "angular_error_deg": 90.13169125458386,
+                        "maximum_beam_power": 0.9911555680231785
+                    },
+                    {
+                        "incident_angle_deg": 50.0,
+                        "selected_beam": 6,
+                        "selected_angle_deg": -50.26844274022758,
+                        "angular_error_deg": 100.26844274022758,
+                        "maximum_beam_power": 0.9699904145918457
+                    },
+                    {
+                        "incident_angle_deg": 55.0,
+                        "selected_beam": 4,
+                        "selected_angle_deg": -56.03357144334919,
+                        "angular_error_deg": 111.03357144334919,
+                        "maximum_beam_power": 0.6945101908669211
+                    },
+                    {
+                        "incident_angle_deg": 60.0,
+                        "selected_beam": 3,
+                        "selected_angle_deg": -59.263158225570734,
+                        "angular_error_deg": 119.26315822557073,
+                        "maximum_beam_power": 0.8654959401196807
+                    },
+                    {
+                        "incident_angle_deg": 65.0,
+                        "selected_beam": 1,
+                        "selected_angle_deg": -66.90288769226002,
+                        "angular_error_deg": 131.90288769226004,
+                        "maximum_beam_power": 0.5167769829252453
+                    },
+                    {
+                        "incident_angle_deg": 70.0,
+                        "selected_beam": 0,
+                        "selected_angle_deg": -71.80512766123321,
+                        "angular_error_deg": 141.8051276612332,
+                        "maximum_beam_power": 0.6896411425372169
+                    }
+                ]
+            }
+        }
+    }
+}

@@ -1,0 +1,12 @@
+{
+  "per_subcarrier_oracle_average_power": 463.4002380371094,
+  "offline_common_beam_average_power": 463.4002380371094,
+  "common_beam_power_loss_percent": 0.0,
+  "common_beam_power_loss_db": 0.0,
+  "frequency_response_max_absolute_error": 9.555351425660774e-07,
+  "common_beam_index": 34,
+  "unique_optimal_beams": 1,
+  "mean_subcarrier_beam_dispersion": 0.0,
+  "maximum_subcarrier_beam_dispersion": 0.0,
+  "baseline_type": "offline_oracle_common_beam"
+}

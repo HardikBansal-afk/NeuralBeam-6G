@@ -1,0 +1,106 @@
+{
+    "3 MHz": {
+        "frequency_selectivity": {
+            "sample_count": 30,
+            "mean": 0.08385169630249341,
+            "std": 0.013230654261811952,
+            "standard_error": 0.0024155759299154225,
+            "ci_lower": 0.07891128880780812,
+            "ci_upper": 0.0887921037971787
+        },
+        "beam_disagreement": {
+            "sample_count": 30,
+            "mean": 0.029785833289225898,
+            "std": 0.023502348377221233,
+            "standard_error": 0.0042909221201830015,
+            "ci_lower": 0.021009912176944714,
+            "ci_upper": 0.03856175440150708
+        },
+        "power_loss_db": {
+            "sample_count": 30,
+            "mean": 0.9162489637125948,
+            "std": 0.7173209884991543,
+            "standard_error": 0.13096429545763022,
+            "ci_lower": 0.648396904581624,
+            "ci_upper": 1.1841010228435656
+        }
+    },
+    "6 MHz": {
+        "frequency_selectivity": {
+            "sample_count": 30,
+            "mean": 0.1565885625779629,
+            "std": 0.021742580071468537,
+            "standard_error": 0.003969633854501868,
+            "ci_lower": 0.14846974975032218,
+            "ci_upper": 0.1647073754056036
+        },
+        "beam_disagreement": {
+            "sample_count": 30,
+            "mean": 0.06012999992569287,
+            "std": 0.041173124184969344,
+            "standard_error": 0.007517149626356406,
+            "ci_lower": 0.044755702685521974,
+            "ci_upper": 0.07550429716586378
+        },
+        "power_loss_db": {
+            "sample_count": 30,
+            "mean": 0.9200350953130018,
+            "std": 0.7149956045617982,
+            "standard_error": 0.1305397403785135,
+            "ci_lower": 0.6530513488145585,
+            "ci_upper": 1.1870188418114451
+        }
+    },
+    "12 MHz": {
+        "frequency_selectivity": {
+            "sample_count": 30,
+            "mean": 0.2740665932496389,
+            "std": 0.031146593473803844,
+            "standard_error": 0.005686563945015185,
+            "ci_lower": 0.2624362641074107,
+            "ci_upper": 0.28569692239186706
+        },
+        "beam_disagreement": {
+            "sample_count": 30,
+            "mean": 0.1271708333492279,
+            "std": 0.07403560495990065,
+            "standard_error": 0.013516990298359649,
+            "ci_lower": 0.09952548411860257,
+            "ci_upper": 0.15481618257985325
+        },
+        "power_loss_db": {
+            "sample_count": 30,
+            "mean": 0.9488283944952605,
+            "std": 0.7139913479621782,
+            "standard_error": 0.1303563890474684,
+            "ci_lower": 0.6822196435739951,
+            "ci_upper": 1.2154371454165258
+        }
+    },
+    "24 MHz": {
+        "frequency_selectivity": {
+            "sample_count": 30,
+            "mean": 0.42111955185731254,
+            "std": 0.034962590971653495,
+            "standard_error": 0.006383266581333694,
+            "ci_lower": 0.4080643058315338,
+            "ci_upper": 0.43417479788309127
+        },
+        "beam_disagreement": {
+            "sample_count": 30,
+            "mean": 0.2288808327913284,
+            "std": 0.09790865800498597,
+            "standard_error": 0.01787559352146319,
+            "ci_lower": 0.19232113905051657,
+            "ci_upper": 0.26544052653214023
+        },
+        "power_loss_db": {
+            "sample_count": 30,
+            "mean": 1.0741276004028029,
+            "std": 0.747278015256429,
+            "standard_error": 0.1364336752278786,
+            "ci_lower": 0.7950894036416392,
+            "ci_upper": 1.3531657971639666
+        }
+    }
+}

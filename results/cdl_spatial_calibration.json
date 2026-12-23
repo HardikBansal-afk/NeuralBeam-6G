@@ -1,0 +1,2624 @@
+{
+    "experiment": "004C.8",
+    "title": "Sionna CDL Spatial Phase Calibration",
+    "channel_model": "CDL-A",
+    "direction": "downlink",
+    "num_antennas": 64,
+    "carrier_frequency_hz": 3500000000.0,
+    "spacing_wavelengths": 0.5,
+    "channel_shape": [
+        8,
+        1,
+        1,
+        1,
+        64,
+        23,
+        200
+    ],
+    "summaries": [
+        {
+            "phase_sign": -1,
+            "mean_direct_correlation": 0.04935530575834748,
+            "mean_conjugated_correlation": 0.3736822552813056,
+            "median_direct_correlation": 0.019710316808122786,
+            "median_conjugated_correlation": 0.4118181910778683,
+            "num_vectors": 184
+        },
+        {
+            "phase_sign": 1,
+            "mean_direct_correlation": 0.3736822552813056,
+            "mean_conjugated_correlation": 0.04935530575834748,
+            "median_direct_correlation": 0.4118181910778683,
+            "median_conjugated_correlation": 0.019710316808122786,
+            "num_vectors": 184
+        }
+    ],
+    "raw_records": [
+        {
+            "phase_sign": -1,
+            "records": [
+                {
+                    "batch": 0,
+                    "path": 0,
+                    "direction_cosine": -0.02824975922703743,
+                    "direct_correlation": 0.2539452184935847,
+                    "conjugated_correlation": 0.24836903438359087
+                },
+                {
+                    "batch": 0,
+                    "path": 1,
+                    "direction_cosine": -0.07300011068582535,
+                    "direct_correlation": 0.23821702804695363,
+                    "conjugated_correlation": 0.4776362548752131
+                },
+                {
+                    "batch": 0,
+                    "path": 2,
+                    "direction_cosine": -0.07300011068582535,
+                    "direct_correlation": 0.1620728263114423,
+                    "conjugated_correlation": 0.5505185033124781
+                },
+                {
+                    "batch": 0,
+                    "path": 3,
+                    "direction_cosine": -0.07300011068582535,
+                    "direct_correlation": 0.009097864160439279,
+                    "conjugated_correlation": 0.008306327949930812
+                },
+                {
+                    "batch": 0,
+                    "path": 4,
+                    "direction_cosine": 0.8436793088912964,
+                    "direct_correlation": 0.012581330684054051,
+                    "conjugated_correlation": 0.8112074153718842
+                },
+                {
+                    "batch": 0,
+                    "path": 5,
+                    "direction_cosine": 0.8436793088912964,
+                    "direct_correlation": 0.01044832226278301,
+                    "conjugated_correlation": 0.015153279164042355
+                },
+                {
+                    "batch": 0,
+                    "path": 6,
+                    "direction_cosine": 0.8436793088912964,
+                    "direct_correlation": 0.008863738202872375,
+                    "conjugated_correlation": 0.008031608158885546
+                },
+                {
+                    "batch": 0,
+                    "path": 7,
+                    "direction_cosine": 0.42361679673194885,
+                    "direct_correlation": 0.013503052421667243,
+                    "conjugated_correlation": 0.013607576269046188
+                },
+                {
+                    "batch": 0,
+                    "path": 8,
+                    "direction_cosine": -0.8079847097396851,
+                    "direct_correlation": 0.017761407302801673,
+                    "conjugated_correlation": 0.6515519180212859
+                },
+                {
+                    "batch": 0,
+                    "path": 9,
+                    "direction_cosine": 0.1590510457754135,
+                    "direct_correlation": 0.036004326262687285,
+                    "conjugated_correlation": 0.3941021629324763
+                },
+                {
+                    "batch": 0,
+                    "path": 10,
+                    "direction_cosine": -0.7951043248176575,
+                    "direct_correlation": 0.020148840867742414,
+                    "conjugated_correlation": 0.5952455184143212
+                },
+                {
+                    "batch": 0,
+                    "path": 11,
+                    "direction_cosine": 0.10629093647003174,
+                    "direct_correlation": 0.10909320342745386,
+                    "conjugated_correlation": 0.011576966903892726
+                },
+                {
+                    "batch": 0,
+                    "path": 12,
+                    "direction_cosine": -0.21264469623565674,
+                    "direct_correlation": 0.050058144887298296,
+                    "conjugated_correlation": 0.027100337219707206
+                },
+                {
+                    "batch": 0,
+                    "path": 13,
+                    "direction_cosine": -0.049503393471241,
+                    "direct_correlation": 0.053260947673547894,
+                    "conjugated_correlation": 0.43387705327325116
+                },
+                {
+                    "batch": 0,
+                    "path": 14,
+                    "direction_cosine": -0.5619715452194214,
+                    "direct_correlation": 0.004752323578387696,
+                    "conjugated_correlation": 0.24847769701291889
+                },
+                {
+                    "batch": 0,
+                    "path": 15,
+                    "direction_cosine": -0.45039138197898865,
+                    "direct_correlation": 0.0020963711523433472,
+                    "conjugated_correlation": 0.5314566627180267
+                },
+                {
+                    "batch": 0,
+                    "path": 16,
+                    "direction_cosine": 0.16878075897693634,
+                    "direct_correlation": 0.017937573236171327,
+                    "conjugated_correlation": 0.40793751379403204
+                },
+                {
+                    "batch": 0,
+                    "path": 17,
+                    "direction_cosine": 0.16649392247200012,
+                    "direct_correlation": 0.004956310281654851,
+                    "conjugated_correlation": 0.4653139659480079
+                },
+                {
+                    "batch": 0,
+                    "path": 18,
+                    "direction_cosine": 0.13397078216075897,
+                    "direct_correlation": 0.04512714473874704,
+                    "conjugated_correlation": 0.3293370381743873
+                },
+                {
+                    "batch": 0,
+                    "path": 19,
+                    "direction_cosine": -0.25308147072792053,
+                    "direct_correlation": 0.010897085286451572,
+                    "conjugated_correlation": 0.624730337712902
+                },
+                {
+                    "batch": 0,
+                    "path": 20,
+                    "direction_cosine": -0.0586831271648407,
+                    "direct_correlation": 0.11687078481977185,
+                    "conjugated_correlation": 0.3563495672005508
+                },
+                {
+                    "batch": 0,
+                    "path": 21,
+                    "direction_cosine": 0.3061191439628601,
+                    "direct_correlation": 0.004181200082431676,
+                    "conjugated_correlation": 0.5028885970399691
+                },
+                {
+                    "batch": 0,
+                    "path": 22,
+                    "direction_cosine": -0.47742635011672974,
+                    "direct_correlation": 0.011096982322481392,
+                    "conjugated_correlation": 0.5127096872732718
+                },
+                {
+                    "batch": 1,
+                    "path": 0,
+                    "direction_cosine": -0.02824975922703743,
+                    "direct_correlation": 0.30560847988828127,
+                    "conjugated_correlation": 0.04196982700921689
+                },
+                {
+                    "batch": 1,
+                    "path": 1,
+                    "direction_cosine": -0.07300011068582535,
+                    "direct_correlation": 0.1559266868885731,
+                    "conjugated_correlation": 0.31518784615862133
+                },
+                {
+                    "batch": 1,
+                    "path": 2,
+                    "direction_cosine": -0.07300011068582535,
+                    "direct_correlation": 0.12593967019887353,
+                    "conjugated_correlation": 0.5909219261465193
+                },
+                {
+                    "batch": 1,
+                    "path": 3,
+                    "direction_cosine": -0.07300011068582535,
+                    "direct_correlation": 0.020635291151491753,
+                    "conjugated_correlation": 0.005188288614824163
+                },
+                {
+                    "batch": 1,
+                    "path": 4,
+                    "direction_cosine": 0.8436793088912964,
+                    "direct_correlation": 0.01008819053602793,
+                    "conjugated_correlation": 0.6436528496292309
+                },
+                {
+                    "batch": 1,
+                    "path": 5,
+                    "direction_cosine": 0.8436793088912964,
+                    "direct_correlation": 0.012183989974988034,
+                    "conjugated_correlation": 0.016667381791328383
+                },
+                {
+                    "batch": 1,
+                    "path": 6,
+                    "direction_cosine": 0.8436793088912964,
+                    "direct_correlation": 0.016108358547775554,
+                    "conjugated_correlation": 0.015782721068040507
+                },
+                {
+                    "batch": 1,
+                    "path": 7,
+                    "direction_cosine": 0.42361679673194885,
+                    "direct_correlation": 0.020581848785904765,
+                    "conjugated_correlation": 0.032482782763917716
+                },
+                {
+                    "batch": 1,
+                    "path": 8,
+                    "direction_cosine": -0.8079847097396851,
+                    "direct_correlation": 0.03237801799149352,
+                    "conjugated_correlation": 0.15624469088036888
+                },
+                {
+                    "batch": 1,
+                    "path": 9,
+                    "direction_cosine": 0.1590510457754135,
+                    "direct_correlation": 0.04844292441734842,
+                    "conjugated_correlation": 0.5148785977309331
+                },
+                {
+                    "batch": 1,
+                    "path": 10,
+                    "direction_cosine": -0.7951043248176575,
+                    "direct_correlation": 0.04170138227882615,
+                    "conjugated_correlation": 0.07945265442658388
+                },
+                {
+                    "batch": 1,
+                    "path": 11,
+                    "direction_cosine": 0.10629093647003174,
+                    "direct_correlation": 0.0829119865771665,
+                    "conjugated_correlation": 0.017745141922263185
+                },
+                {
+                    "batch": 1,
+                    "path": 12,
+                    "direction_cosine": -0.21264469623565674,
+                    "direct_correlation": 0.04271340809856584,
+                    "conjugated_correlation": 0.021406799560360144
+                },
+                {
+                    "batch": 1,
+                    "path": 13,
+                    "direction_cosine": -0.049503393471241,
+                    "direct_correlation": 0.023875189021363052,
+                    "conjugated_correlation": 0.5699591604644061
+                },
+                {
+                    "batch": 1,
+                    "path": 14,
+                    "direction_cosine": -0.5619715452194214,
+                    "direct_correlation": 0.008555421008551823,
+                    "conjugated_correlation": 0.6581306841602844
+                },
+                {
+                    "batch": 1,
+                    "path": 15,
+                    "direction_cosine": -0.45039138197898865,
+                    "direct_correlation": 0.012463270499613899,
+                    "conjugated_correlation": 0.34788023552482
+                },
+                {
+                    "batch": 1,
+                    "path": 16,
+                    "direction_cosine": 0.16878075897693634,
+                    "direct_correlation": 0.013402521518959175,
+                    "conjugated_correlation": 0.20356009061937788
+                },
+                {
+                    "batch": 1,
+                    "path": 17,
+                    "direction_cosine": 0.16649392247200012,
+                    "direct_correlation": 0.02194750860754872,
+                    "conjugated_correlation": 0.43294088566474515
+                },
+                {
+                    "batch": 1,
+                    "path": 18,
+                    "direction_cosine": 0.13397078216075897,
+                    "direct_correlation": 0.03340380326447225,
+                    "conjugated_correlation": 0.5611302283591251
+                },
+                {
+                    "batch": 1,
+                    "path": 19,
+                    "direction_cosine": -0.25308147072792053,
+                    "direct_correlation": 0.007015719407804425,
+                    "conjugated_correlation": 0.8360432559072573
+                },
+                {
+                    "batch": 1,
+                    "path": 20,
+                    "direction_cosine": -0.0586831271648407,
+                    "direct_correlation": 0.0963634934562829,
+                    "conjugated_correlation": 0.7689407345931182
+                },
+                {
+                    "batch": 1,
+                    "path": 21,
+                    "direction_cosine": 0.3061191439628601,
+                    "direct_correlation": 0.003552429180659523,
+                    "conjugated_correlation": 0.54001654588163
+                },
+                {
+                    "batch": 1,
+                    "path": 22,
+                    "direction_cosine": -0.47742635011672974,
+                    "direct_correlation": 0.006809752280628356,
+                    "conjugated_correlation": 0.5075495306316079
+                },
+                {
+                    "batch": 2,
+                    "path": 0,
+                    "direction_cosine": -0.02824975922703743,
+                    "direct_correlation": 0.25551639422841904,
+                    "conjugated_correlation": 0.5889426714208974
+                },
+                {
+                    "batch": 2,
+                    "path": 1,
+                    "direction_cosine": -0.07300011068582535,
+                    "direct_correlation": 0.14587680790909696,
+                    "conjugated_correlation": 0.5638446963183109
+                },
+                {
+                    "batch": 2,
+                    "path": 2,
+                    "direction_cosine": -0.07300011068582535,
+                    "direct_correlation": 0.19554336558889304,
+                    "conjugated_correlation": 0.6207612647956848
+                },
+                {
+                    "batch": 2,
+                    "path": 3,
+                    "direction_cosine": -0.07300011068582535,
+                    "direct_correlation": 0.021093563190034574,
+                    "conjugated_correlation": 0.02593035936955915
+                },
+                {
+                    "batch": 2,
+                    "path": 4,
+                    "direction_cosine": 0.8436793088912964,
+                    "direct_correlation": 0.027494490757737418,
+                    "conjugated_correlation": 0.6339006984233998
+                },
+                {
+                    "batch": 2,
+                    "path": 5,
+                    "direction_cosine": 0.8436793088912964,
+                    "direct_correlation": 0.013240480878549225,
+                    "conjugated_correlation": 0.019197391473126053
+                },
+                {
+                    "batch": 2,
+                    "path": 6,
+                    "direction_cosine": 0.8436793088912964,
+                    "direct_correlation": 0.010211968486500425,
+                    "conjugated_correlation": 0.009042815944747163
+                },
+                {
+                    "batch": 2,
+                    "path": 7,
+                    "direction_cosine": 0.42361679673194885,
+                    "direct_correlation": 0.006703700849136182,
+                    "conjugated_correlation": 0.017136802427464383
+                },
+                {
+                    "batch": 2,
+                    "path": 8,
+                    "direction_cosine": -0.8079847097396851,
+                    "direct_correlation": 0.01942290156793979,
+                    "conjugated_correlation": 0.5194690396263333
+                },
+                {
+                    "batch": 2,
+                    "path": 9,
+                    "direction_cosine": 0.1590510457754135,
+                    "direct_correlation": 0.023408448773860037,
+                    "conjugated_correlation": 0.36258031541687186
+                },
+                {
+                    "batch": 2,
+                    "path": 10,
+                    "direction_cosine": -0.7951043248176575,
+                    "direct_correlation": 0.004274154634283864,
+                    "conjugated_correlation": 0.5383186381008704
+                },
+                {
+                    "batch": 2,
+                    "path": 11,
+                    "direction_cosine": 0.10629093647003174,
+                    "direct_correlation": 0.07897471811079403,
+                    "conjugated_correlation": 0.02251445094749637
+                },
+                {
+                    "batch": 2,
+                    "path": 12,
+                    "direction_cosine": -0.21264469623565674,
+                    "direct_correlation": 0.01600637719144486,
+                    "conjugated_correlation": 0.020583522097253514
+                },
+                {
+                    "batch": 2,
+                    "path": 13,
+                    "direction_cosine": -0.049503393471241,
+                    "direct_correlation": 0.15941898579707203,
+                    "conjugated_correlation": 0.15769424756646105
+                },
+                {
+                    "batch": 2,
+                    "path": 14,
+                    "direction_cosine": -0.5619715452194214,
+                    "direct_correlation": 0.00895754967669534,
+                    "conjugated_correlation": 0.5974790601163235
+                },
+                {
+                    "batch": 2,
+                    "path": 15,
+                    "direction_cosine": -0.45039138197898865,
+                    "direct_correlation": 0.014513536727638327,
+                    "conjugated_correlation": 0.584113621011806
+                },
+                {
+                    "batch": 2,
+                    "path": 16,
+                    "direction_cosine": 0.16878075897693634,
+                    "direct_correlation": 0.026678212650647657,
+                    "conjugated_correlation": 0.2905259420499057
+                },
+                {
+                    "batch": 2,
+                    "path": 17,
+                    "direction_cosine": 0.16649392247200012,
+                    "direct_correlation": 0.01137006909469162,
+                    "conjugated_correlation": 0.4329893046033903
+                },
+                {
+                    "batch": 2,
+                    "path": 18,
+                    "direction_cosine": 0.13397078216075897,
+                    "direct_correlation": 0.020772882670784504,
+                    "conjugated_correlation": 0.44082814915947777
+                },
+                {
+                    "batch": 2,
+                    "path": 19,
+                    "direction_cosine": -0.25308147072792053,
+                    "direct_correlation": 0.027307739066492,
+                    "conjugated_correlation": 0.3322077952301942
+                },
+                {
+                    "batch": 2,
+                    "path": 20,
+                    "direction_cosine": -0.0586831271648407,
+                    "direct_correlation": 0.01455834240535832,
+                    "conjugated_correlation": 0.5701957335261502
+                },
+                {
+                    "batch": 2,
+                    "path": 21,
+                    "direction_cosine": 0.3061191439628601,
+                    "direct_correlation": 0.017729067837253275,
+                    "conjugated_correlation": 0.33117237046944625
+                },
+                {
+                    "batch": 2,
+                    "path": 22,
+                    "direction_cosine": -0.47742635011672974,
+                    "direct_correlation": 0.007274152505434504,
+                    "conjugated_correlation": 0.29411692136112483
+                },
+                {
+                    "batch": 3,
+                    "path": 0,
+                    "direction_cosine": -0.02824975922703743,
+                    "direct_correlation": 0.3091652367870067,
+                    "conjugated_correlation": 0.6600515931117952
+                },
+                {
+                    "batch": 3,
+                    "path": 1,
+                    "direction_cosine": -0.07300011068582535,
+                    "direct_correlation": 0.1546754748543799,
+                    "conjugated_correlation": 0.37244404682489357
+                },
+                {
+                    "batch": 3,
+                    "path": 2,
+                    "direction_cosine": -0.07300011068582535,
+                    "direct_correlation": 0.2423143872710303,
+                    "conjugated_correlation": 0.5769920773995996
+                },
+                {
+                    "batch": 3,
+                    "path": 3,
+                    "direction_cosine": -0.07300011068582535,
+                    "direct_correlation": 0.006691824773424371,
+                    "conjugated_correlation": 0.008955779993748527
+                },
+                {
+                    "batch": 3,
+                    "path": 4,
+                    "direction_cosine": 0.8436793088912964,
+                    "direct_correlation": 0.017747926245304996,
+                    "conjugated_correlation": 0.3405201935934415
+                },
+                {
+                    "batch": 3,
+                    "path": 5,
+                    "direction_cosine": 0.8436793088912964,
+                    "direct_correlation": 0.005816329318184841,
+                    "conjugated_correlation": 0.008206385164142611
+                },
+                {
+                    "batch": 3,
+                    "path": 6,
+                    "direction_cosine": 0.8436793088912964,
+                    "direct_correlation": 0.003993020503917839,
+                    "conjugated_correlation": 0.003518447073777254
+                },
+                {
+                    "batch": 3,
+                    "path": 7,
+                    "direction_cosine": 0.42361679673194885,
+                    "direct_correlation": 0.0050541922832701,
+                    "conjugated_correlation": 0.017034814220780282
+                },
+                {
+                    "batch": 3,
+                    "path": 8,
+                    "direction_cosine": -0.8079847097396851,
+                    "direct_correlation": 0.019997732048305784,
+                    "conjugated_correlation": 0.5411545844823387
+                },
+                {
+                    "batch": 3,
+                    "path": 9,
+                    "direction_cosine": 0.1590510457754135,
+                    "direct_correlation": 0.01926329374401382,
+                    "conjugated_correlation": 0.4806448335543079
+                },
+                {
+                    "batch": 3,
+                    "path": 10,
+                    "direction_cosine": -0.7951043248176575,
+                    "direct_correlation": 0.02822378150373587,
+                    "conjugated_correlation": 0.5792810619125176
+                },
+                {
+                    "batch": 3,
+                    "path": 11,
+                    "direction_cosine": 0.10629093647003174,
+                    "direct_correlation": 0.08859501270963331,
+                    "conjugated_correlation": 0.03185948792164662
+                },
+                {
+                    "batch": 3,
+                    "path": 12,
+                    "direction_cosine": -0.21264469623565674,
+                    "direct_correlation": 0.19425510445601604,
+                    "conjugated_correlation": 0.02834547731243148
+                },
+                {
+                    "batch": 3,
+                    "path": 13,
+                    "direction_cosine": -0.049503393471241,
+                    "direct_correlation": 0.04656596145426081,
+                    "conjugated_correlation": 0.44343008249090693
+                },
+                {
+                    "batch": 3,
+                    "path": 14,
+                    "direction_cosine": -0.5619715452194214,
+                    "direct_correlation": 0.0038508428982011386,
+                    "conjugated_correlation": 0.2203059427868853
+                },
+                {
+                    "batch": 3,
+                    "path": 15,
+                    "direction_cosine": -0.45039138197898865,
+                    "direct_correlation": 0.017044988895009834,
+                    "conjugated_correlation": 0.24143123726850152
+                },
+                {
+                    "batch": 3,
+                    "path": 16,
+                    "direction_cosine": 0.16878075897693634,
+                    "direct_correlation": 0.004224666818051225,
+                    "conjugated_correlation": 0.3359455433022623
+                },
+                {
+                    "batch": 3,
+                    "path": 17,
+                    "direction_cosine": 0.16649392247200012,
+                    "direct_correlation": 0.03471027549473172,
+                    "conjugated_correlation": 0.46107082263370347
+                },
+                {
+                    "batch": 3,
+                    "path": 18,
+                    "direction_cosine": 0.13397078216075897,
+                    "direct_correlation": 0.028465355980203118,
+                    "conjugated_correlation": 0.8431506209567077
+                },
+                {
+                    "batch": 3,
+                    "path": 19,
+                    "direction_cosine": -0.25308147072792053,
+                    "direct_correlation": 0.01500923633290527,
+                    "conjugated_correlation": 0.12818899280209545
+                },
+                {
+                    "batch": 3,
+                    "path": 20,
+                    "direction_cosine": -0.0586831271648407,
+                    "direct_correlation": 0.06272912437560785,
+                    "conjugated_correlation": 0.39347309195726005
+                },
+                {
+                    "batch": 3,
+                    "path": 21,
+                    "direction_cosine": 0.3061191439628601,
+                    "direct_correlation": 0.006538617865147331,
+                    "conjugated_correlation": 0.33203935391565503
+                },
+                {
+                    "batch": 3,
+                    "path": 22,
+                    "direction_cosine": -0.47742635011672974,
+                    "direct_correlation": 0.01689417598767863,
+                    "conjugated_correlation": 0.7550136475102335
+                },
+                {
+                    "batch": 4,
+                    "path": 0,
+                    "direction_cosine": -0.02824975922703743,
+                    "direct_correlation": 0.07186800282852272,
+                    "conjugated_correlation": 0.5186979755931043
+                },
+                {
+                    "batch": 4,
+                    "path": 1,
+                    "direction_cosine": -0.07300011068582535,
+                    "direct_correlation": 0.02870427167635591,
+                    "conjugated_correlation": 0.22483421026631464
+                },
+                {
+                    "batch": 4,
+                    "path": 2,
+                    "direction_cosine": -0.07300011068582535,
+                    "direct_correlation": 0.1550299026357144,
+                    "conjugated_correlation": 0.49645961121861304
+                },
+                {
+                    "batch": 4,
+                    "path": 3,
+                    "direction_cosine": -0.07300011068582535,
+                    "direct_correlation": 0.010111300195319615,
+                    "conjugated_correlation": 0.0035594005373815523
+                },
+                {
+                    "batch": 4,
+                    "path": 4,
+                    "direction_cosine": 0.8436793088912964,
+                    "direct_correlation": 0.028883846514566835,
+                    "conjugated_correlation": 0.5366866273119121
+                },
+                {
+                    "batch": 4,
+                    "path": 5,
+                    "direction_cosine": 0.8436793088912964,
+                    "direct_correlation": 0.001148768788160597,
+                    "conjugated_correlation": 0.0016883528768962804
+                },
+                {
+                    "batch": 4,
+                    "path": 6,
+                    "direction_cosine": 0.8436793088912964,
+                    "direct_correlation": 0.009606794305355215,
+                    "conjugated_correlation": 0.008953813185557052
+                },
+                {
+                    "batch": 4,
+                    "path": 7,
+                    "direction_cosine": 0.42361679673194885,
+                    "direct_correlation": 0.009070128919036176,
+                    "conjugated_correlation": 0.01083912084733116
+                },
+                {
+                    "batch": 4,
+                    "path": 8,
+                    "direction_cosine": -0.8079847097396851,
+                    "direct_correlation": 0.020398204631179626,
+                    "conjugated_correlation": 0.8111920260797011
+                },
+                {
+                    "batch": 4,
+                    "path": 9,
+                    "direction_cosine": 0.1590510457754135,
+                    "direct_correlation": 0.029612013790468707,
+                    "conjugated_correlation": 0.628700104493218
+                },
+                {
+                    "batch": 4,
+                    "path": 10,
+                    "direction_cosine": -0.7951043248176575,
+                    "direct_correlation": 0.023168218401014747,
+                    "conjugated_correlation": 0.42317844066860577
+                },
+                {
+                    "batch": 4,
+                    "path": 11,
+                    "direction_cosine": 0.10629093647003174,
+                    "direct_correlation": 0.02780666932114793,
+                    "conjugated_correlation": 0.002924844793128891
+                },
+                {
+                    "batch": 4,
+                    "path": 12,
+                    "direction_cosine": -0.21264469623565674,
+                    "direct_correlation": 0.05337799691691948,
+                    "conjugated_correlation": 0.04701892467604806
+                },
+                {
+                    "batch": 4,
+                    "path": 13,
+                    "direction_cosine": -0.049503393471241,
+                    "direct_correlation": 0.14575824652324731,
+                    "conjugated_correlation": 0.3959003867144467
+                },
+                {
+                    "batch": 4,
+                    "path": 14,
+                    "direction_cosine": -0.5619715452194214,
+                    "direct_correlation": 0.005441273408866794,
+                    "conjugated_correlation": 0.5147154087118249
+                },
+                {
+                    "batch": 4,
+                    "path": 15,
+                    "direction_cosine": -0.45039138197898865,
+                    "direct_correlation": 0.016417750998929555,
+                    "conjugated_correlation": 0.3488519246503454
+                },
+                {
+                    "batch": 4,
+                    "path": 16,
+                    "direction_cosine": 0.16878075897693634,
+                    "direct_correlation": 0.010374485183549303,
+                    "conjugated_correlation": 0.7065514709898746
+                },
+                {
+                    "batch": 4,
+                    "path": 17,
+                    "direction_cosine": 0.16649392247200012,
+                    "direct_correlation": 0.008874541031341705,
+                    "conjugated_correlation": 0.363349501941206
+                },
+                {
+                    "batch": 4,
+                    "path": 18,
+                    "direction_cosine": 0.13397078216075897,
+                    "direct_correlation": 0.01088775244274776,
+                    "conjugated_correlation": 0.24630473541420278
+                },
+                {
+                    "batch": 4,
+                    "path": 19,
+                    "direction_cosine": -0.25308147072792053,
+                    "direct_correlation": 0.01491694934979026,
+                    "conjugated_correlation": 0.6447166237350448
+                },
+                {
+                    "batch": 4,
+                    "path": 20,
+                    "direction_cosine": -0.0586831271648407,
+                    "direct_correlation": 0.08561888372747206,
+                    "conjugated_correlation": 0.6330353258248302
+                },
+                {
+                    "batch": 4,
+                    "path": 21,
+                    "direction_cosine": 0.3061191439628601,
+                    "direct_correlation": 0.02250616951501674,
+                    "conjugated_correlation": 0.6568034741015029
+                },
+                {
+                    "batch": 4,
+                    "path": 22,
+                    "direction_cosine": -0.47742635011672974,
+                    "direct_correlation": 0.006250101448566443,
+                    "conjugated_correlation": 0.6219919558819584
+                },
+                {
+                    "batch": 5,
+                    "path": 0,
+                    "direction_cosine": -0.02824975922703743,
+                    "direct_correlation": 0.3056419020488332,
+                    "conjugated_correlation": 0.48538808447904636
+                },
+                {
+                    "batch": 5,
+                    "path": 1,
+                    "direction_cosine": -0.07300011068582535,
+                    "direct_correlation": 0.1957425630453768,
+                    "conjugated_correlation": 0.7398676639952589
+                },
+                {
+                    "batch": 5,
+                    "path": 2,
+                    "direction_cosine": -0.07300011068582535,
+                    "direct_correlation": 0.18449921306059244,
+                    "conjugated_correlation": 0.5785610006552657
+                },
+                {
+                    "batch": 5,
+                    "path": 3,
+                    "direction_cosine": -0.07300011068582535,
+                    "direct_correlation": 0.01250494507281557,
+                    "conjugated_correlation": 0.0019909823138591783
+                },
+                {
+                    "batch": 5,
+                    "path": 4,
+                    "direction_cosine": 0.8436793088912964,
+                    "direct_correlation": 0.011950840635723558,
+                    "conjugated_correlation": 0.946857749380381
+                },
+                {
+                    "batch": 5,
+                    "path": 5,
+                    "direction_cosine": 0.8436793088912964,
+                    "direct_correlation": 0.010403026514037345,
+                    "conjugated_correlation": 0.015669809011004374
+                },
+                {
+                    "batch": 5,
+                    "path": 6,
+                    "direction_cosine": 0.8436793088912964,
+                    "direct_correlation": 0.021574568873147917,
+                    "conjugated_correlation": 0.019582408117911284
+                },
+                {
+                    "batch": 5,
+                    "path": 7,
+                    "direction_cosine": 0.42361679673194885,
+                    "direct_correlation": 0.02400225826900436,
+                    "conjugated_correlation": 0.034322714513881664
+                },
+                {
+                    "batch": 5,
+                    "path": 8,
+                    "direction_cosine": -0.8079847097396851,
+                    "direct_correlation": 0.009129103714196465,
+                    "conjugated_correlation": 0.4148545132576696
+                },
+                {
+                    "batch": 5,
+                    "path": 9,
+                    "direction_cosine": 0.1590510457754135,
+                    "direct_correlation": 0.040043861705472875,
+                    "conjugated_correlation": 0.6374119125165473
+                },
+                {
+                    "batch": 5,
+                    "path": 10,
+                    "direction_cosine": -0.7951043248176575,
+                    "direct_correlation": 0.031386938626929074,
+                    "conjugated_correlation": 0.4953386783472045
+                },
+                {
+                    "batch": 5,
+                    "path": 11,
+                    "direction_cosine": 0.10629093647003174,
+                    "direct_correlation": 0.05761820332383852,
+                    "conjugated_correlation": 0.026419656682275812
+                },
+                {
+                    "batch": 5,
+                    "path": 12,
+                    "direction_cosine": -0.21264469623565674,
+                    "direct_correlation": 0.05688657644522841,
+                    "conjugated_correlation": 0.03306068932542156
+                },
+                {
+                    "batch": 5,
+                    "path": 13,
+                    "direction_cosine": -0.049503393471241,
+                    "direct_correlation": 0.011223469897606145,
+                    "conjugated_correlation": 0.3981080097496115
+                },
+                {
+                    "batch": 5,
+                    "path": 14,
+                    "direction_cosine": -0.5619715452194214,
+                    "direct_correlation": 0.022598526572189758,
+                    "conjugated_correlation": 0.6392719739230096
+                },
+                {
+                    "batch": 5,
+                    "path": 15,
+                    "direction_cosine": -0.45039138197898865,
+                    "direct_correlation": 0.006710160238110817,
+                    "conjugated_correlation": 0.732992895630585
+                },
+                {
+                    "batch": 5,
+                    "path": 16,
+                    "direction_cosine": 0.16878075897693634,
+                    "direct_correlation": 0.0020675215857854537,
+                    "conjugated_correlation": 0.4719064242083434
+                },
+                {
+                    "batch": 5,
+                    "path": 17,
+                    "direction_cosine": 0.16649392247200012,
+                    "direct_correlation": 0.009891226106305533,
+                    "conjugated_correlation": 0.6074116666856747
+                },
+                {
+                    "batch": 5,
+                    "path": 18,
+                    "direction_cosine": 0.13397078216075897,
+                    "direct_correlation": 0.014683992476511398,
+                    "conjugated_correlation": 0.7116258471601689
+                },
+                {
+                    "batch": 5,
+                    "path": 19,
+                    "direction_cosine": -0.25308147072792053,
+                    "direct_correlation": 0.0227149055137928,
+                    "conjugated_correlation": 0.4873273469155451
+                },
+                {
+                    "batch": 5,
+                    "path": 20,
+                    "direction_cosine": -0.0586831271648407,
+                    "direct_correlation": 0.018320264395414874,
+                    "conjugated_correlation": 0.4489350535704193
+                },
+                {
+                    "batch": 5,
+                    "path": 21,
+                    "direction_cosine": 0.3061191439628601,
+                    "direct_correlation": 0.020081498146199216,
+                    "conjugated_correlation": 0.5895793439295324
+                },
+                {
+                    "batch": 5,
+                    "path": 22,
+                    "direction_cosine": -0.47742635011672974,
+                    "direct_correlation": 0.004256989347803565,
+                    "conjugated_correlation": 0.5772849354173146
+                },
+                {
+                    "batch": 6,
+                    "path": 0,
+                    "direction_cosine": -0.02824975922703743,
+                    "direct_correlation": 0.4553456831521525,
+                    "conjugated_correlation": 0.408781868898067
+                },
+                {
+                    "batch": 6,
+                    "path": 1,
+                    "direction_cosine": -0.07300011068582535,
+                    "direct_correlation": 0.02479399118507128,
+                    "conjugated_correlation": 0.4270473328312689
+                },
+                {
+                    "batch": 6,
+                    "path": 2,
+                    "direction_cosine": -0.07300011068582535,
+                    "direct_correlation": 0.189865515514867,
+                    "conjugated_correlation": 0.22979451886169117
+                },
+                {
+                    "batch": 6,
+                    "path": 3,
+                    "direction_cosine": -0.07300011068582535,
+                    "direct_correlation": 0.015283836213959585,
+                    "conjugated_correlation": 0.01084834995255358
+                },
+                {
+                    "batch": 6,
+                    "path": 4,
+                    "direction_cosine": 0.8436793088912964,
+                    "direct_correlation": 0.005010919088651817,
+                    "conjugated_correlation": 0.34462165465305256
+                },
+                {
+                    "batch": 6,
+                    "path": 5,
+                    "direction_cosine": 0.8436793088912964,
+                    "direct_correlation": 0.002790757099203744,
+                    "conjugated_correlation": 0.006053516461187681
+                },
+                {
+                    "batch": 6,
+                    "path": 6,
+                    "direction_cosine": 0.8436793088912964,
+                    "direct_correlation": 0.004197692103413446,
+                    "conjugated_correlation": 0.004942876694624112
+                },
+                {
+                    "batch": 6,
+                    "path": 7,
+                    "direction_cosine": 0.42361679673194885,
+                    "direct_correlation": 0.014483123970211165,
+                    "conjugated_correlation": 0.023548879787720873
+                },
+                {
+                    "batch": 6,
+                    "path": 8,
+                    "direction_cosine": -0.8079847097396851,
+                    "direct_correlation": 0.021335294926963715,
+                    "conjugated_correlation": 0.7582422958687995
+                },
+                {
+                    "batch": 6,
+                    "path": 9,
+                    "direction_cosine": 0.1590510457754135,
+                    "direct_correlation": 0.025257681366655904,
+                    "conjugated_correlation": 0.7203683674512479
+                },
+                {
+                    "batch": 6,
+                    "path": 10,
+                    "direction_cosine": -0.7951043248176575,
+                    "direct_correlation": 0.009727585760263967,
+                    "conjugated_correlation": 0.7623768928229376
+                },
+                {
+                    "batch": 6,
+                    "path": 11,
+                    "direction_cosine": 0.10629093647003174,
+                    "direct_correlation": 0.054269952256400834,
+                    "conjugated_correlation": 0.014511362661162338
+                },
+                {
+                    "batch": 6,
+                    "path": 12,
+                    "direction_cosine": -0.21264469623565674,
+                    "direct_correlation": 0.16866946936292576,
+                    "conjugated_correlation": 0.020757648342586525
+                },
+                {
+                    "batch": 6,
+                    "path": 13,
+                    "direction_cosine": -0.049503393471241,
+                    "direct_correlation": 0.03569428704671689,
+                    "conjugated_correlation": 0.47055076737920304
+                },
+                {
+                    "batch": 6,
+                    "path": 14,
+                    "direction_cosine": -0.5619715452194214,
+                    "direct_correlation": 0.00901669970443674,
+                    "conjugated_correlation": 0.6285261460061609
+                },
+                {
+                    "batch": 6,
+                    "path": 15,
+                    "direction_cosine": -0.45039138197898865,
+                    "direct_correlation": 0.017732902806472325,
+                    "conjugated_correlation": 0.3469760016470276
+                },
+                {
+                    "batch": 6,
+                    "path": 16,
+                    "direction_cosine": 0.16878075897693634,
+                    "direct_correlation": 0.024707502755431727,
+                    "conjugated_correlation": 0.7519864609431568
+                },
+                {
+                    "batch": 6,
+                    "path": 17,
+                    "direction_cosine": 0.16649392247200012,
+                    "direct_correlation": 0.009361002598182032,
+                    "conjugated_correlation": 0.8144824547240169
+                },
+                {
+                    "batch": 6,
+                    "path": 18,
+                    "direction_cosine": 0.13397078216075897,
+                    "direct_correlation": 0.02369438712999566,
+                    "conjugated_correlation": 0.5691604089605914
+                },
+                {
+                    "batch": 6,
+                    "path": 19,
+                    "direction_cosine": -0.25308147072792053,
+                    "direct_correlation": 0.019100215757034453,
+                    "conjugated_correlation": 0.5420393970985835
+                },
+                {
+                    "batch": 6,
+                    "path": 20,
+                    "direction_cosine": -0.0586831271648407,
+                    "direct_correlation": 0.055790116727230284,
+                    "conjugated_correlation": 0.8230646829022286
+                },
+                {
+                    "batch": 6,
+                    "path": 21,
+                    "direction_cosine": 0.3061191439628601,
+                    "direct_correlation": 0.015127581662838592,
+                    "conjugated_correlation": 0.3868004767013108
+                },
+                {
+                    "batch": 6,
+                    "path": 22,
+                    "direction_cosine": -0.47742635011672974,
+                    "direct_correlation": 0.015520357179954704,
+                    "conjugated_correlation": 0.6134366745771844
+                },
+                {
+                    "batch": 7,
+                    "path": 0,
+                    "direction_cosine": -0.02824975922703743,
+                    "direct_correlation": 0.26548003781019225,
+                    "conjugated_correlation": 0.17441112348319532
+                },
+                {
+                    "batch": 7,
+                    "path": 1,
+                    "direction_cosine": -0.07300011068582535,
+                    "direct_correlation": 0.20475602422699393,
+                    "conjugated_correlation": 0.44362005077821476
+                },
+                {
+                    "batch": 7,
+                    "path": 2,
+                    "direction_cosine": -0.07300011068582535,
+                    "direct_correlation": 0.07977492400764177,
+                    "conjugated_correlation": 0.3352385473679078
+                },
+                {
+                    "batch": 7,
+                    "path": 3,
+                    "direction_cosine": -0.07300011068582535,
+                    "direct_correlation": 0.00541604324943819,
+                    "conjugated_correlation": 0.010757640887859675
+                },
+                {
+                    "batch": 7,
+                    "path": 4,
+                    "direction_cosine": 0.8436793088912964,
+                    "direct_correlation": 0.029828946937926898,
+                    "conjugated_correlation": 0.12407133658556671
+                },
+                {
+                    "batch": 7,
+                    "path": 5,
+                    "direction_cosine": 0.8436793088912964,
+                    "direct_correlation": 0.01306074610345054,
+                    "conjugated_correlation": 0.0203931773805769
+                },
+                {
+                    "batch": 7,
+                    "path": 6,
+                    "direction_cosine": 0.8436793088912964,
+                    "direct_correlation": 0.009976754119212016,
+                    "conjugated_correlation": 0.008784360016626068
+                },
+                {
+                    "batch": 7,
+                    "path": 7,
+                    "direction_cosine": 0.42361679673194885,
+                    "direct_correlation": 0.015873033604772983,
+                    "conjugated_correlation": 0.01772759648345166
+                },
+                {
+                    "batch": 7,
+                    "path": 8,
+                    "direction_cosine": -0.8079847097396851,
+                    "direct_correlation": 0.021913425261684466,
+                    "conjugated_correlation": 0.8881608013456452
+                },
+                {
+                    "batch": 7,
+                    "path": 9,
+                    "direction_cosine": 0.1590510457754135,
+                    "direct_correlation": 0.029904643752664828,
+                    "conjugated_correlation": 0.4362622722447945
+                },
+                {
+                    "batch": 7,
+                    "path": 10,
+                    "direction_cosine": -0.7951043248176575,
+                    "direct_correlation": 0.01906087607108084,
+                    "conjugated_correlation": 0.548745979890208
+                },
+                {
+                    "batch": 7,
+                    "path": 11,
+                    "direction_cosine": 0.10629093647003174,
+                    "direct_correlation": 0.035693233894012445,
+                    "conjugated_correlation": 0.021326359487550607
+                },
+                {
+                    "batch": 7,
+                    "path": 12,
+                    "direction_cosine": -0.21264469623565674,
+                    "direct_correlation": 0.1559330868827847,
+                    "conjugated_correlation": 0.03193115976029955
+                },
+                {
+                    "batch": 7,
+                    "path": 13,
+                    "direction_cosine": -0.049503393471241,
+                    "direct_correlation": 0.11869342133911558,
+                    "conjugated_correlation": 0.3780801601960875
+                },
+                {
+                    "batch": 7,
+                    "path": 14,
+                    "direction_cosine": -0.5619715452194214,
+                    "direct_correlation": 0.0027745615091521844,
+                    "conjugated_correlation": 0.7123304956304753
+                },
+                {
+                    "batch": 7,
+                    "path": 15,
+                    "direction_cosine": -0.45039138197898865,
+                    "direct_correlation": 0.011568594950492757,
+                    "conjugated_correlation": 0.23806626620192592
+                },
+                {
+                    "batch": 7,
+                    "path": 16,
+                    "direction_cosine": 0.16878075897693634,
+                    "direct_correlation": 0.007854395992240259,
+                    "conjugated_correlation": 0.7606004783277102
+                },
+                {
+                    "batch": 7,
+                    "path": 17,
+                    "direction_cosine": 0.16649392247200012,
+                    "direct_correlation": 0.019173435986108513,
+                    "conjugated_correlation": 0.611698648112722
+                },
+                {
+                    "batch": 7,
+                    "path": 18,
+                    "direction_cosine": 0.13397078216075897,
+                    "direct_correlation": 0.022824769656909077,
+                    "conjugated_correlation": 0.2672306398096393
+                },
+                {
+                    "batch": 7,
+                    "path": 19,
+                    "direction_cosine": -0.25308147072792053,
+                    "direct_correlation": 0.009572024227841557,
+                    "conjugated_correlation": 0.4714944774542567
+                },
+                {
+                    "batch": 7,
+                    "path": 20,
+                    "direction_cosine": -0.0586831271648407,
+                    "direct_correlation": 0.05064790907719818,
+                    "conjugated_correlation": 0.7062592859694178
+                },
+                {
+                    "batch": 7,
+                    "path": 21,
+                    "direction_cosine": 0.3061191439628601,
+                    "direct_correlation": 0.01640203824490752,
+                    "conjugated_correlation": 0.24850363271726006
+                },
+                {
+                    "batch": 7,
+                    "path": 22,
+                    "direction_cosine": -0.47742635011672974,
+                    "direct_correlation": 0.014896105809127785,
+                    "conjugated_correlation": 0.802376012824921
+                }
+            ]
+        },
+        {
+            "phase_sign": 1,
+            "records": [
+                {
+                    "batch": 0,
+                    "path": 0,
+                    "direction_cosine": -0.02824975922703743,
+                    "direct_correlation": 0.24836903438359087,
+                    "conjugated_correlation": 0.2539452184935847
+                },
+                {
+                    "batch": 0,
+                    "path": 1,
+                    "direction_cosine": -0.07300011068582535,
+                    "direct_correlation": 0.4776362548752131,
+                    "conjugated_correlation": 0.23821702804695363
+                },
+                {
+                    "batch": 0,
+                    "path": 2,
+                    "direction_cosine": -0.07300011068582535,
+                    "direct_correlation": 0.5505185033124781,
+                    "conjugated_correlation": 0.1620728263114423
+                },
+                {
+                    "batch": 0,
+                    "path": 3,
+                    "direction_cosine": -0.07300011068582535,
+                    "direct_correlation": 0.008306327949930812,
+                    "conjugated_correlation": 0.009097864160439279
+                },
+                {
+                    "batch": 0,
+                    "path": 4,
+                    "direction_cosine": 0.8436793088912964,
+                    "direct_correlation": 0.8112074153718842,
+                    "conjugated_correlation": 0.012581330684054051
+                },
+                {
+                    "batch": 0,
+                    "path": 5,
+                    "direction_cosine": 0.8436793088912964,
+                    "direct_correlation": 0.015153279164042355,
+                    "conjugated_correlation": 0.01044832226278301
+                },
+                {
+                    "batch": 0,
+                    "path": 6,
+                    "direction_cosine": 0.8436793088912964,
+                    "direct_correlation": 0.008031608158885546,
+                    "conjugated_correlation": 0.008863738202872375
+                },
+                {
+                    "batch": 0,
+                    "path": 7,
+                    "direction_cosine": 0.42361679673194885,
+                    "direct_correlation": 0.013607576269046188,
+                    "conjugated_correlation": 0.013503052421667243
+                },
+                {
+                    "batch": 0,
+                    "path": 8,
+                    "direction_cosine": -0.8079847097396851,
+                    "direct_correlation": 0.6515519180212859,
+                    "conjugated_correlation": 0.017761407302801673
+                },
+                {
+                    "batch": 0,
+                    "path": 9,
+                    "direction_cosine": 0.1590510457754135,
+                    "direct_correlation": 0.3941021629324763,
+                    "conjugated_correlation": 0.036004326262687285
+                },
+                {
+                    "batch": 0,
+                    "path": 10,
+                    "direction_cosine": -0.7951043248176575,
+                    "direct_correlation": 0.5952455184143212,
+                    "conjugated_correlation": 0.020148840867742414
+                },
+                {
+                    "batch": 0,
+                    "path": 11,
+                    "direction_cosine": 0.10629093647003174,
+                    "direct_correlation": 0.011576966903892726,
+                    "conjugated_correlation": 0.10909320342745386
+                },
+                {
+                    "batch": 0,
+                    "path": 12,
+                    "direction_cosine": -0.21264469623565674,
+                    "direct_correlation": 0.027100337219707206,
+                    "conjugated_correlation": 0.050058144887298296
+                },
+                {
+                    "batch": 0,
+                    "path": 13,
+                    "direction_cosine": -0.049503393471241,
+                    "direct_correlation": 0.43387705327325116,
+                    "conjugated_correlation": 0.053260947673547894
+                },
+                {
+                    "batch": 0,
+                    "path": 14,
+                    "direction_cosine": -0.5619715452194214,
+                    "direct_correlation": 0.24847769701291889,
+                    "conjugated_correlation": 0.004752323578387696
+                },
+                {
+                    "batch": 0,
+                    "path": 15,
+                    "direction_cosine": -0.45039138197898865,
+                    "direct_correlation": 0.5314566627180267,
+                    "conjugated_correlation": 0.0020963711523433472
+                },
+                {
+                    "batch": 0,
+                    "path": 16,
+                    "direction_cosine": 0.16878075897693634,
+                    "direct_correlation": 0.40793751379403204,
+                    "conjugated_correlation": 0.017937573236171327
+                },
+                {
+                    "batch": 0,
+                    "path": 17,
+                    "direction_cosine": 0.16649392247200012,
+                    "direct_correlation": 0.4653139659480079,
+                    "conjugated_correlation": 0.004956310281654851
+                },
+                {
+                    "batch": 0,
+                    "path": 18,
+                    "direction_cosine": 0.13397078216075897,
+                    "direct_correlation": 0.3293370381743873,
+                    "conjugated_correlation": 0.04512714473874704
+                },
+                {
+                    "batch": 0,
+                    "path": 19,
+                    "direction_cosine": -0.25308147072792053,
+                    "direct_correlation": 0.624730337712902,
+                    "conjugated_correlation": 0.010897085286451572
+                },
+                {
+                    "batch": 0,
+                    "path": 20,
+                    "direction_cosine": -0.0586831271648407,
+                    "direct_correlation": 0.3563495672005508,
+                    "conjugated_correlation": 0.11687078481977185
+                },
+                {
+                    "batch": 0,
+                    "path": 21,
+                    "direction_cosine": 0.3061191439628601,
+                    "direct_correlation": 0.5028885970399691,
+                    "conjugated_correlation": 0.004181200082431676
+                },
+                {
+                    "batch": 0,
+                    "path": 22,
+                    "direction_cosine": -0.47742635011672974,
+                    "direct_correlation": 0.5127096872732718,
+                    "conjugated_correlation": 0.011096982322481392
+                },
+                {
+                    "batch": 1,
+                    "path": 0,
+                    "direction_cosine": -0.02824975922703743,
+                    "direct_correlation": 0.04196982700921689,
+                    "conjugated_correlation": 0.30560847988828127
+                },
+                {
+                    "batch": 1,
+                    "path": 1,
+                    "direction_cosine": -0.07300011068582535,
+                    "direct_correlation": 0.31518784615862133,
+                    "conjugated_correlation": 0.1559266868885731
+                },
+                {
+                    "batch": 1,
+                    "path": 2,
+                    "direction_cosine": -0.07300011068582535,
+                    "direct_correlation": 0.5909219261465193,
+                    "conjugated_correlation": 0.12593967019887353
+                },
+                {
+                    "batch": 1,
+                    "path": 3,
+                    "direction_cosine": -0.07300011068582535,
+                    "direct_correlation": 0.005188288614824163,
+                    "conjugated_correlation": 0.020635291151491753
+                },
+                {
+                    "batch": 1,
+                    "path": 4,
+                    "direction_cosine": 0.8436793088912964,
+                    "direct_correlation": 0.6436528496292309,
+                    "conjugated_correlation": 0.01008819053602793
+                },
+                {
+                    "batch": 1,
+                    "path": 5,
+                    "direction_cosine": 0.8436793088912964,
+                    "direct_correlation": 0.016667381791328383,
+                    "conjugated_correlation": 0.012183989974988034
+                },
+                {
+                    "batch": 1,
+                    "path": 6,
+                    "direction_cosine": 0.8436793088912964,
+                    "direct_correlation": 0.015782721068040507,
+                    "conjugated_correlation": 0.016108358547775554
+                },
+                {
+                    "batch": 1,
+                    "path": 7,
+                    "direction_cosine": 0.42361679673194885,
+                    "direct_correlation": 0.032482782763917716,
+                    "conjugated_correlation": 0.020581848785904765
+                },
+                {
+                    "batch": 1,
+                    "path": 8,
+                    "direction_cosine": -0.8079847097396851,
+                    "direct_correlation": 0.15624469088036888,
+                    "conjugated_correlation": 0.03237801799149352
+                },
+                {
+                    "batch": 1,
+                    "path": 9,
+                    "direction_cosine": 0.1590510457754135,
+                    "direct_correlation": 0.5148785977309331,
+                    "conjugated_correlation": 0.04844292441734842
+                },
+                {
+                    "batch": 1,
+                    "path": 10,
+                    "direction_cosine": -0.7951043248176575,
+                    "direct_correlation": 0.07945265442658388,
+                    "conjugated_correlation": 0.04170138227882615
+                },
+                {
+                    "batch": 1,
+                    "path": 11,
+                    "direction_cosine": 0.10629093647003174,
+                    "direct_correlation": 0.017745141922263185,
+                    "conjugated_correlation": 0.0829119865771665
+                },
+                {
+                    "batch": 1,
+                    "path": 12,
+                    "direction_cosine": -0.21264469623565674,
+                    "direct_correlation": 0.021406799560360144,
+                    "conjugated_correlation": 0.04271340809856584
+                },
+                {
+                    "batch": 1,
+                    "path": 13,
+                    "direction_cosine": -0.049503393471241,
+                    "direct_correlation": 0.5699591604644061,
+                    "conjugated_correlation": 0.023875189021363052
+                },
+                {
+                    "batch": 1,
+                    "path": 14,
+                    "direction_cosine": -0.5619715452194214,
+                    "direct_correlation": 0.6581306841602844,
+                    "conjugated_correlation": 0.008555421008551823
+                },
+                {
+                    "batch": 1,
+                    "path": 15,
+                    "direction_cosine": -0.45039138197898865,
+                    "direct_correlation": 0.34788023552482,
+                    "conjugated_correlation": 0.012463270499613899
+                },
+                {
+                    "batch": 1,
+                    "path": 16,
+                    "direction_cosine": 0.16878075897693634,
+                    "direct_correlation": 0.20356009061937788,
+                    "conjugated_correlation": 0.013402521518959175
+                },
+                {
+                    "batch": 1,
+                    "path": 17,
+                    "direction_cosine": 0.16649392247200012,
+                    "direct_correlation": 0.43294088566474515,
+                    "conjugated_correlation": 0.02194750860754872
+                },
+                {
+                    "batch": 1,
+                    "path": 18,
+                    "direction_cosine": 0.13397078216075897,
+                    "direct_correlation": 0.5611302283591251,
+                    "conjugated_correlation": 0.03340380326447225
+                },
+                {
+                    "batch": 1,
+                    "path": 19,
+                    "direction_cosine": -0.25308147072792053,
+                    "direct_correlation": 0.8360432559072573,
+                    "conjugated_correlation": 0.007015719407804425
+                },
+                {
+                    "batch": 1,
+                    "path": 20,
+                    "direction_cosine": -0.0586831271648407,
+                    "direct_correlation": 0.7689407345931182,
+                    "conjugated_correlation": 0.0963634934562829
+                },
+                {
+                    "batch": 1,
+                    "path": 21,
+                    "direction_cosine": 0.3061191439628601,
+                    "direct_correlation": 0.54001654588163,
+                    "conjugated_correlation": 0.003552429180659523
+                },
+                {
+                    "batch": 1,
+                    "path": 22,
+                    "direction_cosine": -0.47742635011672974,
+                    "direct_correlation": 0.5075495306316079,
+                    "conjugated_correlation": 0.006809752280628356
+                },
+                {
+                    "batch": 2,
+                    "path": 0,
+                    "direction_cosine": -0.02824975922703743,
+                    "direct_correlation": 0.5889426714208974,
+                    "conjugated_correlation": 0.25551639422841904
+                },
+                {
+                    "batch": 2,
+                    "path": 1,
+                    "direction_cosine": -0.07300011068582535,
+                    "direct_correlation": 0.5638446963183109,
+                    "conjugated_correlation": 0.14587680790909696
+                },
+                {
+                    "batch": 2,
+                    "path": 2,
+                    "direction_cosine": -0.07300011068582535,
+                    "direct_correlation": 0.6207612647956848,
+                    "conjugated_correlation": 0.19554336558889304
+                },
+                {
+                    "batch": 2,
+                    "path": 3,
+                    "direction_cosine": -0.07300011068582535,
+                    "direct_correlation": 0.02593035936955915,
+                    "conjugated_correlation": 0.021093563190034574
+                },
+                {
+                    "batch": 2,
+                    "path": 4,
+                    "direction_cosine": 0.8436793088912964,
+                    "direct_correlation": 0.6339006984233998,
+                    "conjugated_correlation": 0.027494490757737418
+                },
+                {
+                    "batch": 2,
+                    "path": 5,
+                    "direction_cosine": 0.8436793088912964,
+                    "direct_correlation": 0.019197391473126053,
+                    "conjugated_correlation": 0.013240480878549225
+                },
+                {
+                    "batch": 2,
+                    "path": 6,
+                    "direction_cosine": 0.8436793088912964,
+                    "direct_correlation": 0.009042815944747163,
+                    "conjugated_correlation": 0.010211968486500425
+                },
+                {
+                    "batch": 2,
+                    "path": 7,
+                    "direction_cosine": 0.42361679673194885,
+                    "direct_correlation": 0.017136802427464383,
+                    "conjugated_correlation": 0.006703700849136182
+                },
+                {
+                    "batch": 2,
+                    "path": 8,
+                    "direction_cosine": -0.8079847097396851,
+                    "direct_correlation": 0.5194690396263333,
+                    "conjugated_correlation": 0.01942290156793979
+                },
+                {
+                    "batch": 2,
+                    "path": 9,
+                    "direction_cosine": 0.1590510457754135,
+                    "direct_correlation": 0.36258031541687186,
+                    "conjugated_correlation": 0.023408448773860037
+                },
+                {
+                    "batch": 2,
+                    "path": 10,
+                    "direction_cosine": -0.7951043248176575,
+                    "direct_correlation": 0.5383186381008704,
+                    "conjugated_correlation": 0.004274154634283864
+                },
+                {
+                    "batch": 2,
+                    "path": 11,
+                    "direction_cosine": 0.10629093647003174,
+                    "direct_correlation": 0.02251445094749637,
+                    "conjugated_correlation": 0.07897471811079403
+                },
+                {
+                    "batch": 2,
+                    "path": 12,
+                    "direction_cosine": -0.21264469623565674,
+                    "direct_correlation": 0.020583522097253514,
+                    "conjugated_correlation": 0.01600637719144486
+                },
+                {
+                    "batch": 2,
+                    "path": 13,
+                    "direction_cosine": -0.049503393471241,
+                    "direct_correlation": 0.15769424756646105,
+                    "conjugated_correlation": 0.15941898579707203
+                },
+                {
+                    "batch": 2,
+                    "path": 14,
+                    "direction_cosine": -0.5619715452194214,
+                    "direct_correlation": 0.5974790601163235,
+                    "conjugated_correlation": 0.00895754967669534
+                },
+                {
+                    "batch": 2,
+                    "path": 15,
+                    "direction_cosine": -0.45039138197898865,
+                    "direct_correlation": 0.584113621011806,
+                    "conjugated_correlation": 0.014513536727638327
+                },
+                {
+                    "batch": 2,
+                    "path": 16,
+                    "direction_cosine": 0.16878075897693634,
+                    "direct_correlation": 0.2905259420499057,
+                    "conjugated_correlation": 0.026678212650647657
+                },
+                {
+                    "batch": 2,
+                    "path": 17,
+                    "direction_cosine": 0.16649392247200012,
+                    "direct_correlation": 0.4329893046033903,
+                    "conjugated_correlation": 0.01137006909469162
+                },
+                {
+                    "batch": 2,
+                    "path": 18,
+                    "direction_cosine": 0.13397078216075897,
+                    "direct_correlation": 0.44082814915947777,
+                    "conjugated_correlation": 0.020772882670784504
+                },
+                {
+                    "batch": 2,
+                    "path": 19,
+                    "direction_cosine": -0.25308147072792053,
+                    "direct_correlation": 0.3322077952301942,
+                    "conjugated_correlation": 0.027307739066492
+                },
+                {
+                    "batch": 2,
+                    "path": 20,
+                    "direction_cosine": -0.0586831271648407,
+                    "direct_correlation": 0.5701957335261502,
+                    "conjugated_correlation": 0.01455834240535832
+                },
+                {
+                    "batch": 2,
+                    "path": 21,
+                    "direction_cosine": 0.3061191439628601,
+                    "direct_correlation": 0.33117237046944625,
+                    "conjugated_correlation": 0.017729067837253275
+                },
+                {
+                    "batch": 2,
+                    "path": 22,
+                    "direction_cosine": -0.47742635011672974,
+                    "direct_correlation": 0.29411692136112483,
+                    "conjugated_correlation": 0.007274152505434504
+                },
+                {
+                    "batch": 3,
+                    "path": 0,
+                    "direction_cosine": -0.02824975922703743,
+                    "direct_correlation": 0.6600515931117952,
+                    "conjugated_correlation": 0.3091652367870067
+                },
+                {
+                    "batch": 3,
+                    "path": 1,
+                    "direction_cosine": -0.07300011068582535,
+                    "direct_correlation": 0.37244404682489357,
+                    "conjugated_correlation": 0.1546754748543799
+                },
+                {
+                    "batch": 3,
+                    "path": 2,
+                    "direction_cosine": -0.07300011068582535,
+                    "direct_correlation": 0.5769920773995996,
+                    "conjugated_correlation": 0.2423143872710303
+                },
+                {
+                    "batch": 3,
+                    "path": 3,
+                    "direction_cosine": -0.07300011068582535,
+                    "direct_correlation": 0.008955779993748527,
+                    "conjugated_correlation": 0.006691824773424371
+                },
+                {
+                    "batch": 3,
+                    "path": 4,
+                    "direction_cosine": 0.8436793088912964,
+                    "direct_correlation": 0.3405201935934415,
+                    "conjugated_correlation": 0.017747926245304996
+                },
+                {
+                    "batch": 3,
+                    "path": 5,
+                    "direction_cosine": 0.8436793088912964,
+                    "direct_correlation": 0.008206385164142611,
+                    "conjugated_correlation": 0.005816329318184841
+                },
+                {
+                    "batch": 3,
+                    "path": 6,
+                    "direction_cosine": 0.8436793088912964,
+                    "direct_correlation": 0.003518447073777254,
+                    "conjugated_correlation": 0.003993020503917839
+                },
+                {
+                    "batch": 3,
+                    "path": 7,
+                    "direction_cosine": 0.42361679673194885,
+                    "direct_correlation": 0.017034814220780282,
+                    "conjugated_correlation": 0.0050541922832701
+                },
+                {
+                    "batch": 3,
+                    "path": 8,
+                    "direction_cosine": -0.8079847097396851,
+                    "direct_correlation": 0.5411545844823387,
+                    "conjugated_correlation": 0.019997732048305784
+                },
+                {
+                    "batch": 3,
+                    "path": 9,
+                    "direction_cosine": 0.1590510457754135,
+                    "direct_correlation": 0.4806448335543079,
+                    "conjugated_correlation": 0.01926329374401382
+                },
+                {
+                    "batch": 3,
+                    "path": 10,
+                    "direction_cosine": -0.7951043248176575,
+                    "direct_correlation": 0.5792810619125176,
+                    "conjugated_correlation": 0.02822378150373587
+                },
+                {
+                    "batch": 3,
+                    "path": 11,
+                    "direction_cosine": 0.10629093647003174,
+                    "direct_correlation": 0.03185948792164662,
+                    "conjugated_correlation": 0.08859501270963331
+                },
+                {
+                    "batch": 3,
+                    "path": 12,
+                    "direction_cosine": -0.21264469623565674,
+                    "direct_correlation": 0.02834547731243148,
+                    "conjugated_correlation": 0.19425510445601604
+                },
+                {
+                    "batch": 3,
+                    "path": 13,
+                    "direction_cosine": -0.049503393471241,
+                    "direct_correlation": 0.44343008249090693,
+                    "conjugated_correlation": 0.04656596145426081
+                },
+                {
+                    "batch": 3,
+                    "path": 14,
+                    "direction_cosine": -0.5619715452194214,
+                    "direct_correlation": 0.2203059427868853,
+                    "conjugated_correlation": 0.0038508428982011386
+                },
+                {
+                    "batch": 3,
+                    "path": 15,
+                    "direction_cosine": -0.45039138197898865,
+                    "direct_correlation": 0.24143123726850152,
+                    "conjugated_correlation": 0.017044988895009834
+                },
+                {
+                    "batch": 3,
+                    "path": 16,
+                    "direction_cosine": 0.16878075897693634,
+                    "direct_correlation": 0.3359455433022623,
+                    "conjugated_correlation": 0.004224666818051225
+                },
+                {
+                    "batch": 3,
+                    "path": 17,
+                    "direction_cosine": 0.16649392247200012,
+                    "direct_correlation": 0.46107082263370347,
+                    "conjugated_correlation": 0.03471027549473172
+                },
+                {
+                    "batch": 3,
+                    "path": 18,
+                    "direction_cosine": 0.13397078216075897,
+                    "direct_correlation": 0.8431506209567077,
+                    "conjugated_correlation": 0.028465355980203118
+                },
+                {
+                    "batch": 3,
+                    "path": 19,
+                    "direction_cosine": -0.25308147072792053,
+                    "direct_correlation": 0.12818899280209545,
+                    "conjugated_correlation": 0.01500923633290527
+                },
+                {
+                    "batch": 3,
+                    "path": 20,
+                    "direction_cosine": -0.0586831271648407,
+                    "direct_correlation": 0.39347309195726005,
+                    "conjugated_correlation": 0.06272912437560785
+                },
+                {
+                    "batch": 3,
+                    "path": 21,
+                    "direction_cosine": 0.3061191439628601,
+                    "direct_correlation": 0.33203935391565503,
+                    "conjugated_correlation": 0.006538617865147331
+                },
+                {
+                    "batch": 3,
+                    "path": 22,
+                    "direction_cosine": -0.47742635011672974,
+                    "direct_correlation": 0.7550136475102335,
+                    "conjugated_correlation": 0.01689417598767863
+                },
+                {
+                    "batch": 4,
+                    "path": 0,
+                    "direction_cosine": -0.02824975922703743,
+                    "direct_correlation": 0.5186979755931043,
+                    "conjugated_correlation": 0.07186800282852272
+                },
+                {
+                    "batch": 4,
+                    "path": 1,
+                    "direction_cosine": -0.07300011068582535,
+                    "direct_correlation": 0.22483421026631464,
+                    "conjugated_correlation": 0.02870427167635591
+                },
+                {
+                    "batch": 4,
+                    "path": 2,
+                    "direction_cosine": -0.07300011068582535,
+                    "direct_correlation": 0.49645961121861304,
+                    "conjugated_correlation": 0.1550299026357144
+                },
+                {
+                    "batch": 4,
+                    "path": 3,
+                    "direction_cosine": -0.07300011068582535,
+                    "direct_correlation": 0.0035594005373815523,
+                    "conjugated_correlation": 0.010111300195319615
+                },
+                {
+                    "batch": 4,
+                    "path": 4,
+                    "direction_cosine": 0.8436793088912964,
+                    "direct_correlation": 0.5366866273119121,
+                    "conjugated_correlation": 0.028883846514566835
+                },
+                {
+                    "batch": 4,
+                    "path": 5,
+                    "direction_cosine": 0.8436793088912964,
+                    "direct_correlation": 0.0016883528768962804,
+                    "conjugated_correlation": 0.001148768788160597
+                },
+                {
+                    "batch": 4,
+                    "path": 6,
+                    "direction_cosine": 0.8436793088912964,
+                    "direct_correlation": 0.008953813185557052,
+                    "conjugated_correlation": 0.009606794305355215
+                },
+                {
+                    "batch": 4,
+                    "path": 7,
+                    "direction_cosine": 0.42361679673194885,
+                    "direct_correlation": 0.01083912084733116,
+                    "conjugated_correlation": 0.009070128919036176
+                },
+                {
+                    "batch": 4,
+                    "path": 8,
+                    "direction_cosine": -0.8079847097396851,
+                    "direct_correlation": 0.8111920260797011,
+                    "conjugated_correlation": 0.020398204631179626
+                },
+                {
+                    "batch": 4,
+                    "path": 9,
+                    "direction_cosine": 0.1590510457754135,
+                    "direct_correlation": 0.628700104493218,
+                    "conjugated_correlation": 0.029612013790468707
+                },
+                {
+                    "batch": 4,
+                    "path": 10,
+                    "direction_cosine": -0.7951043248176575,
+                    "direct_correlation": 0.42317844066860577,
+                    "conjugated_correlation": 0.023168218401014747
+                },
+                {
+                    "batch": 4,
+                    "path": 11,
+                    "direction_cosine": 0.10629093647003174,
+                    "direct_correlation": 0.002924844793128891,
+                    "conjugated_correlation": 0.02780666932114793
+                },
+                {
+                    "batch": 4,
+                    "path": 12,
+                    "direction_cosine": -0.21264469623565674,
+                    "direct_correlation": 0.04701892467604806,
+                    "conjugated_correlation": 0.05337799691691948
+                },
+                {
+                    "batch": 4,
+                    "path": 13,
+                    "direction_cosine": -0.049503393471241,
+                    "direct_correlation": 0.3959003867144467,
+                    "conjugated_correlation": 0.14575824652324731
+                },
+                {
+                    "batch": 4,
+                    "path": 14,
+                    "direction_cosine": -0.5619715452194214,
+                    "direct_correlation": 0.5147154087118249,
+                    "conjugated_correlation": 0.005441273408866794
+                },
+                {
+                    "batch": 4,
+                    "path": 15,
+                    "direction_cosine": -0.45039138197898865,
+                    "direct_correlation": 0.3488519246503454,
+                    "conjugated_correlation": 0.016417750998929555
+                },
+                {
+                    "batch": 4,
+                    "path": 16,
+                    "direction_cosine": 0.16878075897693634,
+                    "direct_correlation": 0.7065514709898746,
+                    "conjugated_correlation": 0.010374485183549303
+                },
+                {
+                    "batch": 4,
+                    "path": 17,
+                    "direction_cosine": 0.16649392247200012,
+                    "direct_correlation": 0.363349501941206,
+                    "conjugated_correlation": 0.008874541031341705
+                },
+                {
+                    "batch": 4,
+                    "path": 18,
+                    "direction_cosine": 0.13397078216075897,
+                    "direct_correlation": 0.24630473541420278,
+                    "conjugated_correlation": 0.01088775244274776
+                },
+                {
+                    "batch": 4,
+                    "path": 19,
+                    "direction_cosine": -0.25308147072792053,
+                    "direct_correlation": 0.6447166237350448,
+                    "conjugated_correlation": 0.01491694934979026
+                },
+                {
+                    "batch": 4,
+                    "path": 20,
+                    "direction_cosine": -0.0586831271648407,
+                    "direct_correlation": 0.6330353258248302,
+                    "conjugated_correlation": 0.08561888372747206
+                },
+                {
+                    "batch": 4,
+                    "path": 21,
+                    "direction_cosine": 0.3061191439628601,
+                    "direct_correlation": 0.6568034741015029,
+                    "conjugated_correlation": 0.02250616951501674
+                },
+                {
+                    "batch": 4,
+                    "path": 22,
+                    "direction_cosine": -0.47742635011672974,
+                    "direct_correlation": 0.6219919558819584,
+                    "conjugated_correlation": 0.006250101448566443
+                },
+                {
+                    "batch": 5,
+                    "path": 0,
+                    "direction_cosine": -0.02824975922703743,
+                    "direct_correlation": 0.48538808447904636,
+                    "conjugated_correlation": 0.3056419020488332
+                },
+                {
+                    "batch": 5,
+                    "path": 1,
+                    "direction_cosine": -0.07300011068582535,
+                    "direct_correlation": 0.7398676639952589,
+                    "conjugated_correlation": 0.1957425630453768
+                },
+                {
+                    "batch": 5,
+                    "path": 2,
+                    "direction_cosine": -0.07300011068582535,
+                    "direct_correlation": 0.5785610006552657,
+                    "conjugated_correlation": 0.18449921306059244
+                },
+                {
+                    "batch": 5,
+                    "path": 3,
+                    "direction_cosine": -0.07300011068582535,
+                    "direct_correlation": 0.0019909823138591783,
+                    "conjugated_correlation": 0.01250494507281557
+                },
+                {
+                    "batch": 5,
+                    "path": 4,
+                    "direction_cosine": 0.8436793088912964,
+                    "direct_correlation": 0.946857749380381,
+                    "conjugated_correlation": 0.011950840635723558
+                },
+                {
+                    "batch": 5,
+                    "path": 5,
+                    "direction_cosine": 0.8436793088912964,
+                    "direct_correlation": 0.015669809011004374,
+                    "conjugated_correlation": 0.010403026514037345
+                },
+                {
+                    "batch": 5,
+                    "path": 6,
+                    "direction_cosine": 0.8436793088912964,
+                    "direct_correlation": 0.019582408117911284,
+                    "conjugated_correlation": 0.021574568873147917
+                },
+                {
+                    "batch": 5,
+                    "path": 7,
+                    "direction_cosine": 0.42361679673194885,
+                    "direct_correlation": 0.034322714513881664,
+                    "conjugated_correlation": 0.02400225826900436
+                },
+                {
+                    "batch": 5,
+                    "path": 8,
+                    "direction_cosine": -0.8079847097396851,
+                    "direct_correlation": 0.4148545132576696,
+                    "conjugated_correlation": 0.009129103714196465
+                },
+                {
+                    "batch": 5,
+                    "path": 9,
+                    "direction_cosine": 0.1590510457754135,
+                    "direct_correlation": 0.6374119125165473,
+                    "conjugated_correlation": 0.040043861705472875
+                },
+                {
+                    "batch": 5,
+                    "path": 10,
+                    "direction_cosine": -0.7951043248176575,
+                    "direct_correlation": 0.4953386783472045,
+                    "conjugated_correlation": 0.031386938626929074
+                },
+                {
+                    "batch": 5,
+                    "path": 11,
+                    "direction_cosine": 0.10629093647003174,
+                    "direct_correlation": 0.026419656682275812,
+                    "conjugated_correlation": 0.05761820332383852
+                },
+                {
+                    "batch": 5,
+                    "path": 12,
+                    "direction_cosine": -0.21264469623565674,
+                    "direct_correlation": 0.03306068932542156,
+                    "conjugated_correlation": 0.05688657644522841
+                },
+                {
+                    "batch": 5,
+                    "path": 13,
+                    "direction_cosine": -0.049503393471241,
+                    "direct_correlation": 0.3981080097496115,
+                    "conjugated_correlation": 0.011223469897606145
+                },
+                {
+                    "batch": 5,
+                    "path": 14,
+                    "direction_cosine": -0.5619715452194214,
+                    "direct_correlation": 0.6392719739230096,
+                    "conjugated_correlation": 0.022598526572189758
+                },
+                {
+                    "batch": 5,
+                    "path": 15,
+                    "direction_cosine": -0.45039138197898865,
+                    "direct_correlation": 0.732992895630585,
+                    "conjugated_correlation": 0.006710160238110817
+                },
+                {
+                    "batch": 5,
+                    "path": 16,
+                    "direction_cosine": 0.16878075897693634,
+                    "direct_correlation": 0.4719064242083434,
+                    "conjugated_correlation": 0.0020675215857854537
+                },
+                {
+                    "batch": 5,
+                    "path": 17,
+                    "direction_cosine": 0.16649392247200012,
+                    "direct_correlation": 0.6074116666856747,
+                    "conjugated_correlation": 0.009891226106305533
+                },
+                {
+                    "batch": 5,
+                    "path": 18,
+                    "direction_cosine": 0.13397078216075897,
+                    "direct_correlation": 0.7116258471601689,
+                    "conjugated_correlation": 0.014683992476511398
+                },
+                {
+                    "batch": 5,
+                    "path": 19,
+                    "direction_cosine": -0.25308147072792053,
+                    "direct_correlation": 0.4873273469155451,
+                    "conjugated_correlation": 0.0227149055137928
+                },
+                {
+                    "batch": 5,
+                    "path": 20,
+                    "direction_cosine": -0.0586831271648407,
+                    "direct_correlation": 0.4489350535704193,
+                    "conjugated_correlation": 0.018320264395414874
+                },
+                {
+                    "batch": 5,
+                    "path": 21,
+                    "direction_cosine": 0.3061191439628601,
+                    "direct_correlation": 0.5895793439295324,
+                    "conjugated_correlation": 0.020081498146199216
+                },
+                {
+                    "batch": 5,
+                    "path": 22,
+                    "direction_cosine": -0.47742635011672974,
+                    "direct_correlation": 0.5772849354173146,
+                    "conjugated_correlation": 0.004256989347803565
+                },
+                {
+                    "batch": 6,
+                    "path": 0,
+                    "direction_cosine": -0.02824975922703743,
+                    "direct_correlation": 0.408781868898067,
+                    "conjugated_correlation": 0.4553456831521525
+                },
+                {
+                    "batch": 6,
+                    "path": 1,
+                    "direction_cosine": -0.07300011068582535,
+                    "direct_correlation": 0.4270473328312689,
+                    "conjugated_correlation": 0.02479399118507128
+                },
+                {
+                    "batch": 6,
+                    "path": 2,
+                    "direction_cosine": -0.07300011068582535,
+                    "direct_correlation": 0.22979451886169117,
+                    "conjugated_correlation": 0.189865515514867
+                },
+                {
+                    "batch": 6,
+                    "path": 3,
+                    "direction_cosine": -0.07300011068582535,
+                    "direct_correlation": 0.01084834995255358,
+                    "conjugated_correlation": 0.015283836213959585
+                },
+                {
+                    "batch": 6,
+                    "path": 4,
+                    "direction_cosine": 0.8436793088912964,
+                    "direct_correlation": 0.34462165465305256,
+                    "conjugated_correlation": 0.005010919088651817
+                },
+                {
+                    "batch": 6,
+                    "path": 5,
+                    "direction_cosine": 0.8436793088912964,
+                    "direct_correlation": 0.006053516461187681,
+                    "conjugated_correlation": 0.002790757099203744
+                },
+                {
+                    "batch": 6,
+                    "path": 6,
+                    "direction_cosine": 0.8436793088912964,
+                    "direct_correlation": 0.004942876694624112,
+                    "conjugated_correlation": 0.004197692103413446
+                },
+                {
+                    "batch": 6,
+                    "path": 7,
+                    "direction_cosine": 0.42361679673194885,
+                    "direct_correlation": 0.023548879787720873,
+                    "conjugated_correlation": 0.014483123970211165
+                },
+                {
+                    "batch": 6,
+                    "path": 8,
+                    "direction_cosine": -0.8079847097396851,
+                    "direct_correlation": 0.7582422958687995,
+                    "conjugated_correlation": 0.021335294926963715
+                },
+                {
+                    "batch": 6,
+                    "path": 9,
+                    "direction_cosine": 0.1590510457754135,
+                    "direct_correlation": 0.7203683674512479,
+                    "conjugated_correlation": 0.025257681366655904
+                },
+                {
+                    "batch": 6,
+                    "path": 10,
+                    "direction_cosine": -0.7951043248176575,
+                    "direct_correlation": 0.7623768928229376,
+                    "conjugated_correlation": 0.009727585760263967
+                },
+                {
+                    "batch": 6,
+                    "path": 11,
+                    "direction_cosine": 0.10629093647003174,
+                    "direct_correlation": 0.014511362661162338,
+                    "conjugated_correlation": 0.054269952256400834
+                },
+                {
+                    "batch": 6,
+                    "path": 12,
+                    "direction_cosine": -0.21264469623565674,
+                    "direct_correlation": 0.020757648342586525,
+                    "conjugated_correlation": 0.16866946936292576
+                },
+                {
+                    "batch": 6,
+                    "path": 13,
+                    "direction_cosine": -0.049503393471241,
+                    "direct_correlation": 0.47055076737920304,
+                    "conjugated_correlation": 0.03569428704671689
+                },
+                {
+                    "batch": 6,
+                    "path": 14,
+                    "direction_cosine": -0.5619715452194214,
+                    "direct_correlation": 0.6285261460061609,
+                    "conjugated_correlation": 0.00901669970443674
+                },
+                {
+                    "batch": 6,
+                    "path": 15,
+                    "direction_cosine": -0.45039138197898865,
+                    "direct_correlation": 0.3469760016470276,
+                    "conjugated_correlation": 0.017732902806472325
+                },
+                {
+                    "batch": 6,
+                    "path": 16,
+                    "direction_cosine": 0.16878075897693634,
+                    "direct_correlation": 0.7519864609431568,
+                    "conjugated_correlation": 0.024707502755431727
+                },
+                {
+                    "batch": 6,
+                    "path": 17,
+                    "direction_cosine": 0.16649392247200012,
+                    "direct_correlation": 0.8144824547240169,
+                    "conjugated_correlation": 0.009361002598182032
+                },
+                {
+                    "batch": 6,
+                    "path": 18,
+                    "direction_cosine": 0.13397078216075897,
+                    "direct_correlation": 0.5691604089605914,
+                    "conjugated_correlation": 0.02369438712999566
+                },
+                {
+                    "batch": 6,
+                    "path": 19,
+                    "direction_cosine": -0.25308147072792053,
+                    "direct_correlation": 0.5420393970985835,
+                    "conjugated_correlation": 0.019100215757034453
+                },
+                {
+                    "batch": 6,
+                    "path": 20,
+                    "direction_cosine": -0.0586831271648407,
+                    "direct_correlation": 0.8230646829022286,
+                    "conjugated_correlation": 0.055790116727230284
+                },
+                {
+                    "batch": 6,
+                    "path": 21,
+                    "direction_cosine": 0.3061191439628601,
+                    "direct_correlation": 0.3868004767013108,
+                    "conjugated_correlation": 0.015127581662838592
+                },
+                {
+                    "batch": 6,
+                    "path": 22,
+                    "direction_cosine": -0.47742635011672974,
+                    "direct_correlation": 0.6134366745771844,
+                    "conjugated_correlation": 0.015520357179954704
+                },
+                {
+                    "batch": 7,
+                    "path": 0,
+                    "direction_cosine": -0.02824975922703743,
+                    "direct_correlation": 0.17441112348319532,
+                    "conjugated_correlation": 0.26548003781019225
+                },
+                {
+                    "batch": 7,
+                    "path": 1,
+                    "direction_cosine": -0.07300011068582535,
+                    "direct_correlation": 0.44362005077821476,
+                    "conjugated_correlation": 0.20475602422699393
+                },
+                {
+                    "batch": 7,
+                    "path": 2,
+                    "direction_cosine": -0.07300011068582535,
+                    "direct_correlation": 0.3352385473679078,
+                    "conjugated_correlation": 0.07977492400764177
+                },
+                {
+                    "batch": 7,
+                    "path": 3,
+                    "direction_cosine": -0.07300011068582535,
+                    "direct_correlation": 0.010757640887859675,
+                    "conjugated_correlation": 0.00541604324943819
+                },
+                {
+                    "batch": 7,
+                    "path": 4,
+                    "direction_cosine": 0.8436793088912964,
+                    "direct_correlation": 0.12407133658556671,
+                    "conjugated_correlation": 0.029828946937926898
+                },
+                {
+                    "batch": 7,
+                    "path": 5,
+                    "direction_cosine": 0.8436793088912964,
+                    "direct_correlation": 0.0203931773805769,
+                    "conjugated_correlation": 0.01306074610345054
+                },
+                {
+                    "batch": 7,
+                    "path": 6,
+                    "direction_cosine": 0.8436793088912964,
+                    "direct_correlation": 0.008784360016626068,
+                    "conjugated_correlation": 0.009976754119212016
+                },
+                {
+                    "batch": 7,
+                    "path": 7,
+                    "direction_cosine": 0.42361679673194885,
+                    "direct_correlation": 0.01772759648345166,
+                    "conjugated_correlation": 0.015873033604772983
+                },
+                {
+                    "batch": 7,
+                    "path": 8,
+                    "direction_cosine": -0.8079847097396851,
+                    "direct_correlation": 0.8881608013456452,
+                    "conjugated_correlation": 0.021913425261684466
+                },
+                {
+                    "batch": 7,
+                    "path": 9,
+                    "direction_cosine": 0.1590510457754135,
+                    "direct_correlation": 0.4362622722447945,
+                    "conjugated_correlation": 0.029904643752664828
+                },
+                {
+                    "batch": 7,
+                    "path": 10,
+                    "direction_cosine": -0.7951043248176575,
+                    "direct_correlation": 0.548745979890208,
+                    "conjugated_correlation": 0.01906087607108084
+                },
+                {
+                    "batch": 7,
+                    "path": 11,
+                    "direction_cosine": 0.10629093647003174,
+                    "direct_correlation": 0.021326359487550607,
+                    "conjugated_correlation": 0.035693233894012445
+                },
+                {
+                    "batch": 7,
+                    "path": 12,
+                    "direction_cosine": -0.21264469623565674,
+                    "direct_correlation": 0.03193115976029955,
+                    "conjugated_correlation": 0.1559330868827847
+                },
+                {
+                    "batch": 7,
+                    "path": 13,
+                    "direction_cosine": -0.049503393471241,
+                    "direct_correlation": 0.3780801601960875,
+                    "conjugated_correlation": 0.11869342133911558
+                },
+                {
+                    "batch": 7,
+                    "path": 14,
+                    "direction_cosine": -0.5619715452194214,
+                    "direct_correlation": 0.7123304956304753,
+                    "conjugated_correlation": 0.0027745615091521844
+                },
+                {
+                    "batch": 7,
+                    "path": 15,
+                    "direction_cosine": -0.45039138197898865,
+                    "direct_correlation": 0.23806626620192592,
+                    "conjugated_correlation": 0.011568594950492757
+                },
+                {
+                    "batch": 7,
+                    "path": 16,
+                    "direction_cosine": 0.16878075897693634,
+                    "direct_correlation": 0.7606004783277102,
+                    "conjugated_correlation": 0.007854395992240259
+                },
+                {
+                    "batch": 7,
+                    "path": 17,
+                    "direction_cosine": 0.16649392247200012,
+                    "direct_correlation": 0.611698648112722,
+                    "conjugated_correlation": 0.019173435986108513
+                },
+                {
+                    "batch": 7,
+                    "path": 18,
+                    "direction_cosine": 0.13397078216075897,
+                    "direct_correlation": 0.2672306398096393,
+                    "conjugated_correlation": 0.022824769656909077
+                },
+                {
+                    "batch": 7,
+                    "path": 19,
+                    "direction_cosine": -0.25308147072792053,
+                    "direct_correlation": 0.4714944774542567,
+                    "conjugated_correlation": 0.009572024227841557
+                },
+                {
+                    "batch": 7,
+                    "path": 20,
+                    "direction_cosine": -0.0586831271648407,
+                    "direct_correlation": 0.7062592859694178,
+                    "conjugated_correlation": 0.05064790907719818
+                },
+                {
+                    "batch": 7,
+                    "path": 21,
+                    "direction_cosine": 0.3061191439628601,
+                    "direct_correlation": 0.24850363271726006,
+                    "conjugated_correlation": 0.01640203824490752
+                },
+                {
+                    "batch": 7,
+                    "path": 22,
+                    "direction_cosine": -0.47742635011672974,
+                    "direct_correlation": 0.802376012824921,
+                    "conjugated_correlation": 0.014896105809127785
+                }
+            ]
+        }
+    ]
+}
