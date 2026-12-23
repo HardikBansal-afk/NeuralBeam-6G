@@ -2,25 +2,15 @@
 
 ### Predictive Beam Management for AI-Native Wireless Networks
 
-```{=html}
-<p align="center">
-```
-`<strong>`{=html}An experimental research project exploring Machine
-Learning and Deep Learning for intelligent beam management in
-next-generation wireless systems.`</strong>`{=html}
-```{=html}
-</p>
-```
-```{=html}
-<p align="center">
-```
-`<img src="https://img.shields.io/badge/Research-AI%20%2B%206G-2563eb"/>`{=html}
-`<img src="https://img.shields.io/badge/Framework-PyTorch-ee4c2c?logo=pytorch"/>`{=html}
-`<img src="https://img.shields.io/badge/Wireless%20Simulation-NVIDIA%20Sionna-76b900?logo=nvidia"/>`{=html}
-`<img src="https://img.shields.io/badge/Phase%20005-Closed-16a34a"/>`{=html}
-```{=html}
-</p>
-```
+**An experimental research project exploring Machine Learning and Deep
+Learning for intelligent beam management in next-generation wireless
+systems.**
+
+![Research](https://img.shields.io/badge/Research-AI%20%2B%206G-2563eb)
+![PyTorch](https://img.shields.io/badge/Framework-PyTorch-ee4c2c?logo=pytorch)
+![NVIDIA
+Sionna](https://img.shields.io/badge/Wireless%20Simulation-NVIDIA%20Sionna-76b900?logo=nvidia)
+![Phase 005](https://img.shields.io/badge/Phase%20005-Closed-16a34a)
 
 ------------------------------------------------------------------------
 
@@ -43,7 +33,7 @@ datasets, neural ranking architectures and decision-level evaluation.
 
 This work is being developed alongside learning and exploration through
 the **NVIDIA 6G Developer Program**. The program provides an opportunity
-to explore the technologies and research directions emerging around
+to explore technologies and research directions emerging around
 AI-native wireless networks, including the NVIDIA wireless ecosystem,
 Sionna and AI Aerial.
 
@@ -56,61 +46,28 @@ official NVIDIA project, product, deployment or endorsement.
 
 ### Spatial beamforming and codebook
 
-```{=html}
-<p align="center">
-```
-`<img src="results/beam_selection.png" alt="Conventional beam selection compared with user angle" width="82%"/>`{=html}
-```{=html}
-</p>
-```
-```{=html}
-<p align="center">
-```
-`<img src="results/beam_codebook.png" alt="Beam codebook visualization" width="82%"/>`{=html}
-```{=html}
-</p>
-```
+![Conventional beam selection compared with user
+angle](results/beam_selection.png)
+
+![Beam codebook visualization](results/beam_codebook.png)
+
 ### CDL spatial channel experiments
 
-```{=html}
-<p align="center">
-```
-`<img src="results/cdl_beam_heatmap.png" alt="CDL beam heatmap" width="82%"/>`{=html}
-```{=html}
-</p>
-```
-```{=html}
-<p align="center">
-```
-`<img src="results/cdl_spatial_correlation.png" alt="CDL spatial correlation" width="82%"/>`{=html}
-```{=html}
-</p>
-```
+![CDL beam heatmap](results/cdl_beam_heatmap.png)
+
+![CDL spatial correlation](results/cdl_spatial_correlation.png)
+
 ### OFDM and frequency-selective analysis
 
-```{=html}
-<p align="center">
-```
-`<img src="results/ofdm_frequency_correlation.png" alt="OFDM frequency correlation" width="82%"/>`{=html}
-```{=html}
-</p>
-```
-```{=html}
-<p align="center">
-```
-`<img src="results/bandwidth_selectivity.png" alt="Bandwidth selectivity analysis" width="82%"/>`{=html}
-```{=html}
-</p>
-```
+![OFDM frequency correlation](results/ofdm_frequency_correlation.png)
+
+![Bandwidth selectivity analysis](results/bandwidth_selectivity.png)
+
 ### Predictive ranking --- Phase 005
 
-```{=html}
-<p align="center">
-```
-`<img src="results/phase_005/visualizations/NeuralBeam6G_Relative_Ranking_Premium.png" alt="Relative temporal ranking model comparison" width="100%"/>`{=html}
-```{=html}
-</p>
-```
+![Relative temporal ranking model
+comparison](results/phase_005/visualizations/NeuralBeam6G_Relative_Ranking_Premium.png)
+
 The Phase 005 comparison reports pairwise ranking performance on the
 locked test set. The relative temporal model improved pairwise accuracy
 and ROC-AUC over the original Siamese baseline at the evaluated 1 ms, 2
@@ -209,12 +166,17 @@ flowchart TD
 This phase investigated temporal pairwise ranking of candidate beams at
 future horizons of **1 ms, 2 ms and 5 ms**.
 
-Key work: - Trajectory-aware temporal datasets and future beam labels. -
-Pairwise beam-ranking datasets. - Siamese ranking baseline. -
-Margin-aware ranking objective ablation. - Relative temporal ranking
-architecture with explicit swap antisymmetry. - Validation comparison
-and trajectory-cluster bootstrap analysis. - Frozen-model evaluation on
-a locked test set. - Global utility and decision-level evaluation.
+Key work:
+
+-   Trajectory-aware temporal datasets and future beam labels.
+-   Pairwise beam-ranking datasets.
+-   Siamese ranking baseline.
+-   Margin-aware ranking objective ablation.
+-   Relative temporal ranking architecture with explicit swap
+    antisymmetry.
+-   Validation comparison and trajectory-cluster bootstrap analysis.
+-   Frozen-model evaluation on a locked test set.
+-   Global utility and decision-level evaluation.
 
 #### Locked-test pairwise ranking results
 
@@ -383,15 +345,9 @@ wireless communication, 6G and predictive beam management.
 
 ------------------------------------------------------------------------
 
-```{=html}
-<p align="center">
-```
-`<strong>`{=html}NeuralBeam-6G`</strong>`{=html}`<br/>`{=html}
-`<em>`{=html}Exploring the intersection of AI and next-generation
-wireless communication.`</em>`{=html}
-```{=html}
-</p>
-```
+**NeuralBeam-6G** --- *Exploring the intersection of AI and
+next-generation wireless communication.*
+
 **Disclaimer:** NeuralBeam-6G is an independent research and engineering
 project. It is not an official NVIDIA product, and participation in the
 NVIDIA 6G Developer Program does not imply NVIDIA endorsement of this
