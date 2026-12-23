@@ -1,0 +1,140 @@
+{
+  "phase": "005",
+  "experiment": "Predictive Beam Management",
+  "verification_time_utc": "2026-12-23T15:34:09.744617+00:00",
+  "artifacts": [
+    {
+      "artifact": "Temporal dataset manifest",
+      "status": "FOUND",
+      "size_mb": 1.802,
+      "path": "/content/gdrive/MyDrive/NeuralBeam-6G/output/temporal_dataset_005_24/dataset_manifest.json"
+    },
+    {
+      "artifact": "Pairwise baseline checkpoint",
+      "status": "FOUND",
+      "size_mb": 0.16,
+      "path": "/content/gdrive/MyDrive/NeuralBeam-6G/output/siamese_ranking_005_39_4/best_model.pt"
+    },
+    {
+      "artifact": "Margin-aware checkpoint",
+      "status": "FOUND",
+      "size_mb": 0.214,
+      "path": "/content/gdrive/MyDrive/NeuralBeam-6G/output/siamese_relative_ranking_005_39_7/training/best_model.pt"
+    },
+    {
+      "artifact": "Relative validation comparison",
+      "status": "FOUND",
+      "size_mb": 0.001,
+      "path": "/content/gdrive/MyDrive/NeuralBeam-6G/output/siamese_relative_ranking_005_39_7/baseline_vs_relative_validation_005_39_7_7.csv"
+    },
+    {
+      "artifact": "Cluster bootstrap predictions",
+      "status": "FOUND",
+      "size_mb": 9.907,
+      "path": "/content/gdrive/MyDrive/NeuralBeam-6G/output/siamese_relative_ranking_005_39_7/clustered_validation_predictions_005_39_7_8.npz"
+    },
+    {
+      "artifact": "Locked test comparison",
+      "status": "FOUND",
+      "size_mb": 0.001,
+      "path": "/content/gdrive/MyDrive/NeuralBeam-6G/output/siamese_relative_ranking_005_39_7/locked_test_comparison_005_39_8.csv"
+    },
+    {
+      "artifact": "005.40 model checkpoint",
+      "status": "FOUND",
+      "size_mb": 0.197,
+      "path": "/content/gdrive/MyDrive/NeuralBeam-6G/output/temporal_siamese_005_40/best_model.pt"
+    },
+    {
+      "artifact": "005.40 training history",
+      "status": "FOUND",
+      "size_mb": 0.002,
+      "path": "/content/gdrive/MyDrive/NeuralBeam-6G/output/temporal_siamese_005_40/training_history.json"
+    },
+    {
+      "artifact": "005.40 horizon validation",
+      "status": "FOUND",
+      "size_mb": 0.0,
+      "path": "/content/gdrive/MyDrive/NeuralBeam-6G/output/temporal_siamese_005_40/horizon_validation_005_40_5.csv"
+    },
+    {
+      "artifact": "005.40 decision pilot",
+      "status": "FOUND",
+      "size_mb": 0.0,
+      "path": "/content/gdrive/MyDrive/NeuralBeam-6G/output/temporal_siamese_005_40/decision_validation_pilot_005_40_6_1.csv"
+    },
+    {
+      "artifact": "005.40 decision diagnostics",
+      "status": "FOUND",
+      "size_mb": 0.034,
+      "path": "/content/gdrive/MyDrive/NeuralBeam-6G/output/temporal_siamese_005_40/decision_diagnostics_005_40_6_2.csv"
+    }
+  ],
+  "training_history_available": true,
+  "training_history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.6618929001634644,
+      "train_accuracy": 0.592835441468254,
+      "validation_loss": 0.7457770382534928,
+      "validation_accuracy": 0.5373621113397348,
+      "seconds": 447.1979446411133
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.661415736814959,
+      "train_accuracy": 0.5926614858906526,
+      "validation_loss": 0.7224316279474982,
+      "validation_accuracy": 0.5350919495884774,
+      "seconds": 206.96687698364258
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.6605365222782428,
+      "train_accuracy": 0.5927567882863022,
+      "validation_loss": 0.7242247476172218,
+      "validation_accuracy": 0.5607326317443987,
+      "seconds": 214.00292921066284
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.6569600715757281,
+      "train_accuracy": 0.5988086817803253,
+      "validation_loss": 0.7307475347686806,
+      "validation_accuracy": 0.5513027977823503,
+      "seconds": 209.10432815551758
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.6572124565346157,
+      "train_accuracy": 0.5970450133499902,
+      "validation_loss": 0.6893049873442316,
+      "validation_accuracy": 0.55167609739369,
+      "seconds": 205.3771357536316
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.6558506478462971,
+      "train_accuracy": 0.5995538776210072,
+      "validation_loss": 0.6896713400846428,
+      "validation_accuracy": 0.5381703317901234,
+      "seconds": 206.08785796165466
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.6558413993440935,
+      "train_accuracy": 0.5980079885606506,
+      "validation_loss": 0.6903886879259012,
+      "validation_accuracy": 0.556428969478738,
+      "seconds": 210.99698090553284
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.655473011231016,
+      "train_accuracy": 0.5986069775132276,
+      "validation_loss": 0.720992064715849,
+      "validation_accuracy": 0.5645504686785551,
+      "seconds": 202.5350739955902
+    }
+  ]
+}

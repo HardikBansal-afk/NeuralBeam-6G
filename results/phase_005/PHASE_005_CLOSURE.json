@@ -1,0 +1,32 @@
+{
+  "phase": "005",
+  "title": "Predictive Beam Management",
+  "status": "CLOSED",
+  "closed_at_utc": "2026-12-23T15:35:11.648831+00:00",
+  "experiments": {
+    "temporal_dataset": "COMPLETED",
+    "pairwise_dataset_and_audits": "COMPLETED",
+    "siamese_baseline": "COMPLETED",
+    "margin_aware_ablation": "COMPLETED",
+    "relative_temporal_ranker": "COMPLETED",
+    "validation_and_bootstrap": "COMPLETED",
+    "locked_test_evaluation": "COMPLETED",
+    "utility_ranker_005_40": "EVALUATED_NOT_ACCEPTED_FOR_BEAM_SELECTION",
+    "decision_level_evaluation": "COMPLETED_WITH_NEGATIVE_RESULT"
+  },
+  "final_conclusions": [
+    "Relative temporal ranking improved pairwise accuracy and ROC-AUC over the original Siamese baseline on the locked test set.",
+    "Relative temporal ranking had worse locked-test log loss.",
+    "The 005.40 utility ranker failed to outperform persistence in the decision-level pilot.",
+    "Reversing utility scores made decision-level performance worse.",
+    "Pairwise ranking quality did not translate into reliable global beam selection."
+  ],
+  "limitations": [
+    "Decision-level pilot covered 100 validation windows and 16 selected subcarriers.",
+    "Trajectory-cluster bootstrap used 18 validation trajectories.",
+    "Simulation-only results; no OTA validation.",
+    "Earlier CDL physical phase-convention validation remains unresolved."
+  ],
+  "next_phase": "006",
+  "next_phase_title": "Advanced Temporal Prediction and Transformer-Based Models"
+}
