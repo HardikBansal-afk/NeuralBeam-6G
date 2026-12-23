@@ -1,26 +1,23 @@
-# NeuralBeam-6G 📡
+# NeuralBeam-6G
 
-### Towards AI-Native Wireless Networks Through Predictive Beam Management
+### Predictive Beam Management for AI-Native Wireless Networks
 
 ```{=html}
 <p align="center">
 ```
-**An experimental research project exploring Machine Learning, Deep
-Learning, wireless channel modelling, and predictive beam management for
-next-generation wireless communication systems.**
-
+`<strong>`{=html}An experimental research project exploring Machine
+Learning and Deep Learning for intelligent beam management in
+next-generation wireless systems.`</strong>`{=html}
 ```{=html}
 </p>
 ```
 ```{=html}
 <p align="center">
 ```
-![Python](https://img.shields.io/badge/Python-3.10%2B-blue?logo=python)
-![PyTorch](https://img.shields.io/badge/PyTorch-Deep%20Learning-ee4c2c?logo=pytorch)
-![Sionna](https://img.shields.io/badge/NVIDIA-Sionna-76B900?logo=nvidia)
-![Research](https://img.shields.io/badge/Project-Research%20%26%20Development-38BDF8)
-![Status](https://img.shields.io/badge/Status-Active-success)
-
+`<img src="https://img.shields.io/badge/Research-AI%20%2B%206G-2563eb"/>`{=html}
+`<img src="https://img.shields.io/badge/Framework-PyTorch-ee4c2c?logo=pytorch"/>`{=html}
+`<img src="https://img.shields.io/badge/Wireless%20Simulation-NVIDIA%20Sionna-76b900?logo=nvidia"/>`{=html}
+`<img src="https://img.shields.io/badge/Phase%20005-Closed-16a34a"/>`{=html}
 ```{=html}
 </p>
 ```
@@ -29,248 +26,244 @@ next-generation wireless communication systems.**
 
 ## Overview
 
-As wireless communication evolves towards 6G, traditional
-signal-processing approaches are expected to increasingly work alongside
-AI-driven methods.
+NeuralBeam-6G investigates predictive beam management for
+next-generation wireless communication systems.
 
-One important challenge is **beam management**.
+Directional wireless links depend on selecting suitable beams as
+propagation conditions and user mobility change. Conventional beam
+selection reacts to observed channel conditions. This project explores
+whether temporal learning models can use recent beam-power history to
+rank candidate beams for future time horizons.
 
-In directional wireless communication systems, beam selection plays a
-crucial role in maintaining reliable connectivity. However, changing
-channel conditions and user mobility can make selecting an appropriate
-beam challenging.
-
-**NeuralBeam-6G** explores whether temporal Machine Learning and Deep
-Learning models can anticipate future beam behaviour and contribute to
-more intelligent beam-management strategies.
-
-The project combines wireless channel simulation, spatial beamforming,
-OFDM analysis, temporal dataset engineering, and neural ranking
-architectures into an experimental research pipeline.
-
-The broader objective is to investigate the potential of AI-native
-wireless systems under predictive and low-latency constraints.
+The research pipeline combines wireless channel modelling, antenna
+arrays, spatial beamforming, OFDM analysis, mobility-aware temporal
+datasets, neural ranking architectures and decision-level evaluation.
 
 ## NVIDIA 6G Developer Program
 
-This project is being developed as part of my learning and exploration
-through the **NVIDIA 6G Developer Program**.
+This work is being developed alongside learning and exploration through
+the **NVIDIA 6G Developer Program**. The program provides an opportunity
+to explore the technologies and research directions emerging around
+AI-native wireless networks, including the NVIDIA wireless ecosystem,
+Sionna and AI Aerial.
 
-The program provides an opportunity to explore NVIDIA's wireless AI
-ecosystem, including technologies such as NVIDIA Sionna and AI Aerial,
-and investigate the intersection of accelerated computing, Machine
-Learning, and next-generation wireless communication.
-
-NeuralBeam-6G is an independent experimental research project. Its
-current simulation results should not be interpreted as deployment or
-validation on NVIDIA production radio infrastructure.
+NeuralBeam-6G is an independent experimental project. It is not an
+official NVIDIA project, product, deployment or endorsement.
 
 ------------------------------------------------------------------------
 
-## Research Objectives
+## Visual tour
 
--   Model wireless propagation and fading under different channel
-    conditions.
--   Understand spatial beamforming and beam-selection behaviour.
--   Explore multipath propagation and spatial channel characteristics.
--   Investigate OFDM and MIMO-related signal-processing behaviour.
--   Construct trajectory-aware temporal datasets for predictive beam
-    management.
--   Develop Deep Learning architectures for future beam ranking.
--   Evaluate learned approaches against conventional decision-making
-    baselines.
--   Explore advanced temporal architectures for AI-assisted wireless
-    systems.
+### Spatial beamforming and codebook
+
+```{=html}
+<p align="center">
+```
+`<img src="results/beam_selection.png" alt="Conventional beam selection compared with user angle" width="82%"/>`{=html}
+```{=html}
+</p>
+```
+```{=html}
+<p align="center">
+```
+`<img src="results/beam_codebook.png" alt="Beam codebook visualization" width="82%"/>`{=html}
+```{=html}
+</p>
+```
+### CDL spatial channel experiments
+
+```{=html}
+<p align="center">
+```
+`<img src="results/cdl_beam_heatmap.png" alt="CDL beam heatmap" width="82%"/>`{=html}
+```{=html}
+</p>
+```
+```{=html}
+<p align="center">
+```
+`<img src="results/cdl_spatial_correlation.png" alt="CDL spatial correlation" width="82%"/>`{=html}
+```{=html}
+</p>
+```
+### OFDM and frequency-selective analysis
+
+```{=html}
+<p align="center">
+```
+`<img src="results/ofdm_frequency_correlation.png" alt="OFDM frequency correlation" width="82%"/>`{=html}
+```{=html}
+</p>
+```
+```{=html}
+<p align="center">
+```
+`<img src="results/bandwidth_selectivity.png" alt="Bandwidth selectivity analysis" width="82%"/>`{=html}
+```{=html}
+</p>
+```
+### Predictive ranking --- Phase 005
+
+```{=html}
+<p align="center">
+```
+`<img src="results/phase_005/visualizations/NeuralBeam6G_Relative_Ranking_Premium.png" alt="Relative temporal ranking model comparison" width="100%"/>`{=html}
+```{=html}
+</p>
+```
+The Phase 005 comparison reports pairwise ranking performance on the
+locked test set. The relative temporal model improved pairwise accuracy
+and ROC-AUC over the original Siamese baseline at the evaluated 1 ms, 2
+ms and 5 ms horizons.
+
+See [`results/phase_005/`](results/phase_005/) for detailed figures and
+reports.
 
 ------------------------------------------------------------------------
 
-## System Architecture
+## Research objectives
+
+1.  Simulate wireless propagation under representative fading and
+    multipath channel models.
+2.  Study spatial beamforming, antenna patterns and beam-selection
+    behaviour.
+3.  Analyse OFDM frequency selectivity, subcarrier behaviour and beam
+    disagreement.
+4.  Build trajectory-aware datasets containing historical beam-power
+    observations and future targets.
+5.  Train temporal neural models to compare and rank candidate beams.
+6.  Evaluate learned ranking against baselines and distinguish pairwise
+    metrics from actual beam-selection utility.
+7.  Investigate temporal prediction, counterfactual analysis and
+    decision-support methods.
+
+## Architecture and workflow
 
 ``` mermaid
 flowchart TD
-    A[Wireless Channel Modelling] --> B[Spatial Beamforming]
-    B --> C[Channel and Beam Analysis]
-    C --> D[OFDM and MIMO Experiments]
-    D --> E[Temporal Dataset Engineering]
-    E --> F[Deep Learning Models]
-    F --> G[Pairwise Beam Ranking]
-    G --> H[Decision-Level Evaluation]
-    H --> I[Advanced Temporal Prediction]
-    I --> J[Future AI-Native Beam Management]
+    A[Wireless channel simulation] --> B[Spatial beamforming and codebooks]
+    B --> C[CDL, TDL and OFDM analysis]
+    C --> D[Mobility-aware data generation]
+    D --> E[Temporal feature and target construction]
+    E --> F[Siamese pairwise ranking]
+    E --> G[Relative temporal ranking]
+    F --> H[Validation and locked-test evaluation]
+    G --> H
+    H --> I[Decision-level evaluation]
+    I --> J[Advanced temporal prediction]
 ```
 
-### Major Components
+## Technology stack
 
-  -----------------------------------------------------------------------
-  Component                           Description
-  ----------------------------------- -----------------------------------
-  Channel Simulation                  Rayleigh, TDL and CDL channel
-                                      modelling
-
-  Beamforming                         Antenna arrays, steering vectors
-                                      and beam codebooks
-
-  Spatial Analysis                    Beam coverage, angular distribution
-                                      and spatial correlation
-
-  OFDM Analysis                       Frequency correlation, beam
-                                      dispersion and bandwidth studies
-
-  Temporal Dataset                    Historical beam-power observations
-                                      and future targets
-
-  Deep Learning                       Siamese and relative temporal
-                                      ranking architectures
-
-  Evaluation                          Pairwise metrics, decision-level
-                                      metrics and persistence comparisons
-  -----------------------------------------------------------------------
+  Area                     Tools
+  ------------------------ ------------------------------
+  Programming              Python
+  Deep learning            PyTorch
+  Wireless simulation      NVIDIA Sionna
+  Numerical computing      NumPy, SciPy
+  Data analysis            Pandas
+  Visualization            Matplotlib
+  Experiment environment   Google Colab, Jupyter, macOS
+  Version control          Git, GitHub
 
 ------------------------------------------------------------------------
 
-## Technology Stack
+## Research progress
 
-  Category              Technologies
-  --------------------- -----------------------------------------
-  Programming           Python
-  Deep Learning         PyTorch
-  Wireless Simulation   NVIDIA Sionna
-  Numerical Computing   NumPy, SciPy
-  Data Processing       Pandas
-  Visualization         Matplotlib
-  Development           Jupyter Notebook, Google Colab, VS Code
-  Version Control       Git and GitHub
-
-------------------------------------------------------------------------
-
-## Research Progress
-
-The project is being developed through sequential experimental phases.
-
-### Phase 001 --- Conventional Beamforming
+### Phase 001 --- Conventional beamforming
 
 **Status: Completed**
 
--   Implemented conventional beam-selection experiments.
--   Explored antenna steering and beam codebooks.
--   Investigated beam coverage and antenna patterns.
--   Analysed beam-selection behaviour against user-angle variation.
+-   Conventional beam-selection experiments.
+-   Antenna steering, beam codebooks and beam patterns.
+-   Angular coverage and selected-beam behaviour.
 
-### Phase 002 --- Rayleigh Channel Simulation
-
-**Status: Completed**
-
--   Implemented Rayleigh fading channel experiments.
--   Examined channel-power behaviour.
--   Investigated signal and noise power characteristics.
-
-### Phase 003 --- 3GPP TDL Channel Modelling
+### Phase 002 --- Rayleigh channel simulation
 
 **Status: Completed**
 
--   Explored 3GPP TDL channel models.
--   Investigated multipath fading and delay characteristics.
--   Analysed channel-power distributions and fading behaviour.
+-   Rayleigh fading channel experiments.
+-   Channel-power behaviour and signal/noise characteristics.
 
-### Phase 004 --- CDL Spatial Beamforming and OFDM
+### Phase 003 --- 3GPP TDL channel modelling
 
 **Status: Completed**
 
--   Explored CDL spatial channel modelling.
--   Implemented spatial beamforming experiments.
--   Investigated beam-power distributions and angular characteristics.
--   Analysed OFDM frequency correlation and subcarrier behaviour.
--   Explored bandwidth, beam disagreement and power-loss
-    characteristics.
+-   TDL multipath channel experiments.
+-   Delay and fading characteristics and channel-power distributions.
 
-### Phase 005 --- Predictive Beam Management
+### Phase 004 --- CDL spatial beamforming and OFDM
+
+**Status: Completed**
+
+-   CDL spatial channel modelling and beamforming.
+-   Beam-power distributions, angular behaviour and spatial correlation.
+-   OFDM frequency correlation, bandwidth selectivity, subcarrier
+    behaviour and beam disagreement.
+-   Statistical and physical-angle validation artifacts.
+
+### Phase 005 --- Predictive beam management
 
 **Status: Closed**
 
-This phase investigated whether temporal Deep Learning models could
-learn future beam relationships.
+This phase investigated temporal pairwise ranking of candidate beams at
+future horizons of **1 ms, 2 ms and 5 ms**.
 
-Major developments:
+Key work: - Trajectory-aware temporal datasets and future beam labels. -
+Pairwise beam-ranking datasets. - Siamese ranking baseline. -
+Margin-aware ranking objective ablation. - Relative temporal ranking
+architecture with explicit swap antisymmetry. - Validation comparison
+and trajectory-cluster bootstrap analysis. - Frozen-model evaluation on
+a locked test set. - Global utility and decision-level evaluation.
 
--   Constructed trajectory-aware temporal datasets.
--   Created pairwise beam-ranking datasets.
--   Developed a Siamese ranking baseline.
--   Investigated margin-aware ranking objectives.
--   Developed a relative temporal ranking architecture.
--   Conducted validation comparisons and trajectory-cluster bootstrap
-    analysis.
--   Evaluated frozen models on a locked test set.
--   Investigated global utility-based beam selection.
+#### Locked-test pairwise ranking results
 
-#### Relative Temporal Ranking --- Locked Test Results
+  -----------------------------------------------------------------------
+  Horizon           Original       Relative       Original       Relative
+                     Siamese       temporal        Siamese       temporal
+                    accuracy       accuracy        ROC-AUC        ROC-AUC
+  ----------- -------------- -------------- -------------- --------------
+  1 ms                57.95%     **58.90%**        0.61599    **0.62565**
 
-  Prediction Horizon     Siamese Accuracy   Relative Temporal Accuracy
-  -------------------- ------------------ ----------------------------
-  1 ms                             57.95%                       58.90%
-  2 ms                             57.28%                       58.37%
-  5 ms                             55.13%                       56.33%
+  2 ms                57.28%     **58.37%**        0.60619    **0.61825**
 
-  Prediction Horizon     Siamese ROC-AUC   Relative Temporal ROC-AUC
-  -------------------- ----------------- ---------------------------
-  1 ms                           0.61599                     0.62565
-  2 ms                           0.60619                     0.61825
-  5 ms                           0.57582                     0.58919
+  5 ms                55.13%     **56.33%**        0.57582    **0.58919**
+  -----------------------------------------------------------------------
 
-Each horizon contains 373,248 pairwise test comparisons.
+Each horizon contains **373,248 pairwise test comparisons**.
 
-The relative temporal model improved pairwise accuracy and ROC-AUC
-across all three horizons.
+The relative temporal model improved pairwise accuracy and ROC-AUC at
+all three evaluated horizons. Its locked-test log loss was worse than
+the baseline at all three horizons, indicating a calibration trade-off.
 
-However, its locked-test log loss was worse than the baseline across all
-horizons, indicating a calibration trade-off.
+**Important distinction:** pairwise ranking quality is not the same as
+global beam-selection quality. In the decision-level validation pilot,
+the tested utility-ranker strategy performed substantially worse than
+persistence. This is retained as a negative finding, not presented as a
+successful beam-selection result.
 
-**Important research finding:** Improved pairwise ranking performance
-does not necessarily translate into improved global beam-selection
-decisions.
+See the [Phase 005 final
+report](results/phase_005/PHASE_005_FINAL_REPORT.md), [closure
+record](results/phase_005/PHASE_005_CLOSURE.json), and [Phase 006
+handoff](results/phase_005/PHASE_006_HANDOFF.md).
 
-The utility-ranking experiment demonstrated that the tested learned
-decision strategy performed substantially worse than persistence in the
-evaluated decision-level pilot.
+### Phase 006 --- Advanced temporal prediction
 
-This distinction is an important direction for future research.
+**Status: Next research phase**
 
-### Phase 006 --- Advanced Temporal Prediction
-
-**Status: Planned / In Progress**
-
-The next stage will investigate more advanced temporal learning
-approaches, including Transformer-based architectures.
-
-Research directions include:
-
--   Temporal representation learning.
--   Transformer-based beam prediction.
--   Long-range temporal dependencies.
--   Prediction across multiple future horizons.
--   Decision-oriented evaluation against persistence baselines.
+Investigate stronger temporal representations and prediction methods,
+including Transformer-based approaches. Evaluation will continue to
+distinguish predictive metrics from decision-level utility and compare
+against persistence baselines.
 
 ------------------------------------------------------------------------
 
-## Project Structure
-
-The repository is organized to separate simulation modules, experiments,
-research documentation, and generated results.
+## Repository structure
 
 ``` text
 NeuralBeam-6G/
-├── data/
-├── docs/
-├── experiments/
 ├── notebooks/
-├── results/
-│   ├── beam_codebook.png
-│   ├── beam_coverage_heatmap.png
-│   ├── beam_patterns.png
-│   ├── cdl_beam_heatmap.png
-│   ├── cdl_spatial_correlation.png
-│   ├── multipath_analysis.png
-│   ├── ofdm_frequency_correlation.png
-│   └── ...
+│   └── NeuralBeam_005_19_Cloud.ipynb
 ├── src/
 │   └── neuralbeam/
 │       ├── agents/
@@ -278,162 +271,128 @@ NeuralBeam-6G/
 │       ├── data/
 │       ├── orchestration/
 │       └── simulation/
-├── tests/
+├── experiments/
+├── results/
+│   ├── phase_005/
+│   │   ├── visualizations/
+│   │   ├── PHASE_005_CLOSURE.json
+│   │   ├── PHASE_005_FINAL_REPORT.md
+│   │   └── PHASE_006_HANDOFF.md
+│   └── ...
 ├── pyproject.toml
 ├── requirements.txt
 └── README.md
 ```
 
-*The structure above represents the major project areas; individual
-modules and files may evolve as development continues.*
+Large generated datasets and model checkpoints are intentionally not
+tracked in Git.
 
-------------------------------------------------------------------------
+## Getting started
 
-## Installation
-
-### 1. Clone the repository
+### Clone
 
 ``` bash
-git clone https://github.com/YOUR_USERNAME/NeuralBeam-6G.git
+git clone https://github.com/HardikBansal-afk/NeuralBeam-6G.git
 cd NeuralBeam-6G
 ```
 
-### 2. Create a virtual environment
-
-``` bash
-python -m venv .venv
-```
-
-Activate it:
+### Environment
 
 **macOS / Linux**
 
 ``` bash
+python3 -m venv .venv
 source .venv/bin/activate
 ```
 
 **Windows**
 
-``` bash
+``` powershell
+python -m venv .venv
 .venv\Scripts\activate
 ```
 
-### 3. Install dependencies
+### Install
 
 ``` bash
-pip install --upgrade pip
+python -m pip install --upgrade pip
 pip install -r requirements.txt
-```
-
-### 4. Install the project in editable mode
-
-``` bash
 pip install -e .
 ```
 
-### 5. Verify the environment
+Explore `src/neuralbeam/simulation/` for channel and beamforming
+implementations, `src/neuralbeam/data/` for dataset generation and
+analysis, `notebooks/` for the Colab workflow, and `results/` for
+figures, metrics and phase reports.
 
-``` bash
-python -c "import torch; import sionna; print('PyTorch:', torch.__version__); print('Sionna:', sionna.__version__)"
-```
-
-Individual experiments are maintained in their respective modules,
-notebooks, and experiment scripts. Refer to the corresponding experiment
-documentation for execution instructions.
-
-------------------------------------------------------------------------
-
-## Experimental Results and Visualizations
-
-The `results/` directory contains visual outputs from the wireless
-simulation and signal-processing experiments.
-
-These include:
-
--   Beam coverage heatmaps.
--   Antenna beam patterns.
--   CDL beam-power visualizations.
--   Multipath analysis.
--   Spatial correlation matrices.
--   Angular distributions.
--   OFDM frequency-correlation plots.
--   Bandwidth and beam-disagreement comparisons.
-
-The results are intended to illustrate experimental behaviour and
-support further analysis.
+Some experiments require generated datasets that are intentionally
+excluded from Git. Follow the relevant experiment documentation and
+data-generation scripts before running those workflows.
 
 ------------------------------------------------------------------------
 
-## Research Limitations
+## Evaluation principles and limitations
 
-NeuralBeam-6G is an ongoing experimental research project.
+The reported results are simulation-based experimental findings, not
+over-the-air validation or deployment claims.
 
-1.  Current results are primarily based on simulation rather than
-    over-the-air radio measurements.
-2.  Pairwise ranking improvements have not yet demonstrated
-    corresponding improvements in global beam-selection decisions.
-3.  Decision-level evaluation of the utility ranker has been conducted
-    on a limited validation pilot.
-4.  Trajectory-cluster bootstrap analysis is based on 18 independent
-    validation trajectories.
-5.  Physical CDL phase-convention validation remains an open issue from
-    earlier experiments.
-6.  Real-time inference, deployment latency and hardware-level radio
-    performance have not yet been established.
+-   Pairwise ranking accuracy and ROC-AUC do not establish improved
+    global beam selection.
+-   The Phase 005 decision-level pilot used a limited validation sample
+    and is not a full-scale evaluation.
+-   Trajectory-cluster bootstrap analysis used 18 independent validation
+    trajectories; inference is limited and conditional on those
+    trajectories.
+-   The relative temporal model showed a calibration trade-off, with
+    worse locked-test log loss despite improved pairwise accuracy and
+    ROC-AUC.
+-   Physical CDL phase-convention validation remains an open limitation
+    from earlier experiments.
+-   Real-time inference latency, hardware deployment performance and OTA
+    behaviour have not been established.
 
-These limitations will guide subsequent experimental phases.
+These limitations inform the next phase of development.
 
-------------------------------------------------------------------------
-
-## Future Research Directions
+## Future directions
 
 -   Transformer-based temporal beam prediction.
--   More effective decision-level beam-selection objectives.
+-   Decision-oriented ranking and beam-selection objectives.
 -   Counterfactual modelling for beam-management decisions.
 -   Reinforcement Learning for adaptive beam management.
 -   Generative AI for interpreting and explaining model decisions.
 -   Efficient inference under low-latency constraints.
--   Further validation using advanced wireless simulation environments.
-
-------------------------------------------------------------------------
+-   Further evaluation using advanced wireless simulation environments.
 
 ## Acknowledgements
 
-I am grateful for the opportunity to explore next-generation wireless
-technologies through the **NVIDIA 6G Developer Program**.
-
-I would also like to acknowledge the open-source research ecosystem,
-particularly NVIDIA Sionna and the PyTorch community, for enabling
-experimentation in wireless simulation and Deep Learning.
-
-------------------------------------------------------------------------
+This project is informed by exploration through the **NVIDIA 6G
+Developer Program** and by the open research and engineering ecosystems
+around NVIDIA Sionna, PyTorch, NumPy and SciPy.
 
 ## Author
 
-**Hardik Bansal**
-
+**Hardik Bansal**\
 B.Tech --- Computer Science and Engineering
 
-**Research Interests** - Artificial Intelligence and Machine Learning -
-Deep Learning - Wireless Communication - 6G and AI-Native Networks -
-Predictive Beam Management
+Interests: Artificial Intelligence, Machine Learning, Deep Learning,
+wireless communication, 6G and predictive beam management.
 
-GitHub: [HardikBansal-afk](https://github.com/HardikBansal-afk)
+-   GitHub: [HardikBansal-afk](https://github.com/HardikBansal-afk)
+-   Project:
+    [NeuralBeam-6G](https://github.com/HardikBansal-afk/NeuralBeam-6G)
 
 ------------------------------------------------------------------------
 
 ```{=html}
 <p align="center">
 ```
-**NeuralBeam-6G**
-
-*Exploring the intersection of AI, accelerated computing and
-next-generation wireless communication.*
-
+`<strong>`{=html}NeuralBeam-6G`</strong>`{=html}`<br/>`{=html}
+`<em>`{=html}Exploring the intersection of AI and next-generation
+wireless communication.`</em>`{=html}
 ```{=html}
 </p>
 ```
 **Disclaimer:** NeuralBeam-6G is an independent research and engineering
-project. It is not an official NVIDIA product or an NVIDIA-endorsed
-implementation. References to NVIDIA technologies describe the tools and
-ecosystem being explored.
+project. It is not an official NVIDIA product, and participation in the
+NVIDIA 6G Developer Program does not imply NVIDIA endorsement of this
+repository or its results.
